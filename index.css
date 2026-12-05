@@ -2049,3 +2049,25 @@
   .slide-pair > .slide-art { max-height:360px; }
   .connector-map { padding:4px; }
 }
+
+/* White canvas, coral accents and editorial typography from the V2 deck. */
+.hero { background:#fff; color:#171415; padding:108px 0 42px; }
+.hero-content h1, .hero-content h1 span { color:#171415; -webkit-text-fill-color:currentColor; }
+.hero-content p, .hero-content .hero-label { color:#494341; }
+.hero .btn-primary, nav:not(.scrolled) .btn-nav { background:#b72f20; color:white !important; box-shadow:none; }
+.hero .btn-primary:hover { background:#922319; color:white; }
+.hero .btn-ghost, .hero .btn-ghost:hover { border-color:#c5b7b2; color:#413b38; }
+nav:not(.scrolled) { background:#fff; border-bottom-color:#eee6e2; }
+nav:not(.scrolled) .nav-logo svg path { fill:#e34833; }
+nav:not(.scrolled) .nav-logo-text { color:#b72f20; }
+nav:not(.scrolled) .nav-links a:not(.btn-nav):not(.active) { color:#4c413d !important; }
+nav:not(.scrolled) .hamburger span { background:#302724; }
+.connector-map { border:1px solid #eee4df; }
+.team-photo { object-position:center; }
+#track-record .deck-grid { margin-top:32px; }
+.margin-example { width:100%; border-collapse:collapse; max-width:790px; font-variant-numeric:tabular-nums; }
+.margin-example :is(th,td) { text-align:left; padding:12px; border-bottom:1px solid #e8dfdb; }
+.margin-example thead { background:#fff1ed; }
+.executive-questions { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; padding-left:1.6em; margin-top:28px; }
+.executive-questions li::marker { color:#b72f20; font-weight:700; }
+@media(max-width:700px) { .executive-questions { grid-template-columns:1fr; gap:18px; } }

@@ -140,7 +140,7 @@
 }
   </script>
 
-  <link rel="stylesheet" href="../index.css?v=deck-art-2">
+  <link rel="stylesheet" href="../index.css?v=connector-v2-1">
 </head>
 <body>
 
@@ -190,13 +190,24 @@
       <a href="#contact" class="btn-primary">Programează o discuție de 30 de minute</a>
       <a href="#how" class="btn-ghost">Vezi cum funcționează</a>
     </div>
-    <a class="connector-map" href="/images/connector-map.webp"><img class="slide-art" src="/images/connector-map.webp" width="1828" height="868" alt="Diagrama surselor de date, a permisiunilor și a asistenților AI" fetchpriority="high"></a>
-    <ol class="deck-flow" aria-label="De la sistemele companiei la asistenții AI aprobați">
-      <li><strong>Sistemele tale</strong><span>ERP · CRM · Baze de date · Stocare · Documente</span></li>
-      <li><strong>TVL Data Connector</strong><span>Sincronizare · Pregătirea datelor · Permisiuni</span></li>
-      <li><strong>Asistenți AI aprobați</strong><span>TVL Data Chatbot · Claude · ChatGPT · Gemini · Copilot</span></li>
-    </ol>
+    <a class="connector-map" href="/images/connector-map-v2.webp"><img class="slide-art" src="/images/connector-map-v2.webp" width="1796" height="918" alt="Diagrama surselor de date, a permisiunilor și a asistenților AI" fetchpriority="high"></a>
+
     <p class="deck-flow-note">Conectorul sincronizează și pregătește datele. TVL Data Chatbot și ceilalți asistenți AI aprobați le folosesc pentru a răspunde la întrebări.</p>
+  </div>
+</section>
+
+<section class="deck-section" id="track-record">
+  <div class="container"><div class="slide-pair"><div>
+    <div class="section-tag">ECHIPA</div>
+    <h2 class="section-h2">TVL Tech</h2>
+    <p class="deck-intro">Echipa din spatele TVL Data Connector. Inginerie software, implementare AI și formare, în București și Luxemburg.</p>
+    <p>ISO/IEC 27001 · ISO 9001</p></div><img class="slide-art team-photo" src="/images/tvl-team.webp" width="1117" height="1200" alt="Echipa TVL Tech" loading="lazy"></div>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Integrăm</h3><p>Conectăm ERP, CRM, baze de date și platforme de documente.</p></article>
+        <article class="deck-card"><h3>Construim</h3><p>Dezvoltăm aplicații și agenți AI care folosesc datele aprobate ale companiei.</p></article>
+        <article class="deck-card"><h3>Instruim</h3><p>TVL Academy pregătește echipele pentru folosirea asistenților AI și automatizarea proceselor.</p></article>
+    </div>
+    <p class="deck-intro deck-note">Proiecte și colaborări: Romstal (asociere asistată de AI cu coduri SAP), Network One Distribution, Brainactive AI (proiectarea automată a chestionarelor) și New Silk Road Network (actualizare de platformă și migrare de date). Inițiative asociate: Ocean Enterprise și MediMint.</p>
   </div>
 </section>
 
@@ -254,7 +265,7 @@
   <div class="container">
     <div class="section-tag">ASISTENT AI LOCAL</div>
     <h2 class="section-h2">TVL Data Chatbot</h2>
-    <p class="deck-intro">Pune întrebări despre datele din mai multe sisteme. Chatbotul poate rula într-un mediu pe care îl controlezi.</p>
+    <p class="deck-intro">Pune întrebări despre datele din mai multe sisteme. Chatbotul poate rula într-un mediu pe care îl controlezi. TVL Data Chatbot trimite cererea către conector prin Model Context Protocol (MCP). Conectorul verifică permisiunile înainte de a returna înregistrările.</p>
     <div class="deck-grid">
         <article class="deck-card"><h3>Care dintre oportunitățile închise nu au factură?</h3><p>Exemplu ilustrativ: chatbotul verifică oportunitățile din Salesforce în raport cu facturile din SAP și arată înregistrările pe care se bazează răspunsul.</p></article>
         <article class="deck-card"><h3>Acces în limitele fiecărui rol</h3><p>Chatbotul folosește doar datele pe care utilizatorul are dreptul să le vadă. Poți verifica sursele și regulile de asociere a oportunităților cu facturile.</p></article>
@@ -263,34 +274,15 @@
   </div>
 </section>
 
-<section class="deck-section" id="board">
-  <div class="container">
-    <div class="slide-pair"><div>
-    <div class="section-tag">CEO ȘI CONSILIUL DE ADMINISTRAȚIE</div>
-    <h2 class="section-h2">Ce întrebări poți pune despre datele companiei?</h2>
-    <p class="deck-intro">Exemple pentru CEO și consiliul de administrație. Răspunsurile depind de surse și de permisiuni.</p>
-    <ol class="deck-questions">
-      <li>Ce clienți generează venituri mari, dar profit mic după reduceri și retururi?</li>
-      <li>Care este expunerea financiară la primii zece parteneri, la nivel de grup?</li>
-      <li>Unde am pierdut vânzări din lipsă de stoc, deși alte depozite aveau marfă?</li>
-      <li>Ce linii de produse sau fabrici au avut cea mai mare scădere a marjei operaționale?</li>
-      <li>Ce contracte cu risc ridicat expiră sau se reînnoiesc automat în următoarele două trimestre?</li>
-      <li>Cum au evoluat veniturile și profitul per angajat, pe divizii, față de anul trecut?</li>
-      <li>Ce inițiative aprobate de consiliu depășesc bugetul sau sunt în întârziere?</li>
-      <li>Unde depindem de un singur furnizor, deși există alternative?</li>
-      <li>Ce clienți strategici și-au redus comenzile cu peste 15% față de aceeași perioadă a anului trecut?</li>
-      <li>Cum ar afecta marja pe canal o scumpire cu 10% a unei materii prime?</li>
-    </ol>
-  </div><img class="slide-art" src="/images/business-questions.webp" width="762" height="1000" alt="" loading="lazy"></div>
-  </div>
-</section>
 
+
+<section class="deck-section"><div class="container"><div class="section-tag">Răspuns ilustrativ · date fictive</div><h2 class="section-h2">Care dintre clienții mari au cele mai mici marje?</h2><p class="deck-intro">Dintre primii zece clienți după venitul net din trimestrul trecut, care trei au avut cele mai mici marje brute?</p><table class="margin-example"><thead><tr><th scope="col">Client</th><th scope="col">Venit net</th><th scope="col">Marjă brută</th></tr></thead><tbody><tr><th scope="row">A</th><td>1.200.000 €</td><td>8%</td></tr><tr><th scope="row">B</th><td>980.000 €</td><td>12%</td></tr><tr><th scope="row">C</th><td>870.000 €</td><td>14%</td></tr></tbody></table><p class="deck-intro">Cât din marja mică a clientului A se explică prin reduceri, retururi sau costurile produselor? Verifică facturile de vânzare, notele de credit și costul bunurilor vândute.</p></div></section>
 <section class="deck-section" id="sovereignty">
   <div class="container">
     <div class="slide-pair"><div>
     <div class="section-tag">PROTECȚIA DATELOR ȘI GUVERNANȚĂ</div>
     <h2 class="section-h2">Stabilește regulile înainte să dai acces agenților</h2>
-    <p class="deck-intro">Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare.</p>
+    <p class="deck-intro">Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare. Soluția poate rula și într-o rețea izolată. Fiecare agent are propria identitate. Un agent financiar poate citi facturi și semnala neconcordanțe. Echipa financiară aprobă plățile.</p>
     </div><img class="slide-art" src="/images/hosting.webp" width="834" height="1000" alt="" loading="lazy"></div>
     <div class="slide-pair protection"><div><div class="deck-grid">
         <article class="deck-card"><h3>Selectează doar datele necesare</h3><p>Definește roluri și reguli pe tabele, coloane și rânduri. Trimite către fiecare destinație doar datele de care are nevoie.</p></article>
@@ -359,20 +351,9 @@
   </div>
 </section>
 
-<section class="deck-section" id="track-record">
-  <div class="container">
-    <div class="section-tag">ECHIPA</div>
-    <h2 class="section-h2">TVL Tech</h2>
-    <p class="deck-intro">Echipa din spatele TVL Data Connector. Inginerie software, implementare AI și formare, în București și Luxemburg.</p>
-    <div class="deck-grid">
-        <article class="deck-card"><h3>Integrăm</h3><p>Conectăm ERP, CRM, baze de date și platforme de documente.</p></article>
-        <article class="deck-card"><h3>Construim</h3><p>Dezvoltăm aplicații și agenți AI care folosesc datele aprobate ale companiei.</p></article>
-        <article class="deck-card"><h3>Instruim</h3><p>TVL Academy pregătește echipele pentru folosirea asistenților AI și automatizarea proceselor.</p></article>
-    </div>
-    <p class="deck-intro deck-note">Proiecte și colaborări: Romstal (asociere asistată de AI cu coduri SAP), Network One Distribution, Brainactive AI (proiectarea automată a chestionarelor) și New Silk Road Network (actualizare de platformă și migrare de date). Inițiative asociate: Ocean Enterprise și MediMint.</p>
-  </div>
-</section>
 
+
+<section class="deck-section" id="board"><div class="container"><h2 class="section-h2">Întrebări pentru CEO și consiliu</h2><ol class="executive-questions"><li>Ce clienți generează venituri mari, dar profit mic după reduceri și retururi?</li><li>Ce inițiative sau investiții aprobate de consiliu în primul trimestru au depășit bugetul sau au întârzieri?</li><li>În ce măsură depindem de un singur furnizor pentru materii prime critice?</li></ol></div></section>
 <section class="deck-section" id="faq"><div class="container"><h2 class="section-h2">Întrebări frecvente</h2><div class="deck-faq">
       <details><summary>Care este diferența dintre TVL Data Connector și TVL Data Chatbot?</summary><p>Conectorul leagă sistemele și controlează accesul. Chatbotul răspunde folosind datele pe care utilizatorul are dreptul să le vadă.</p></details>
       <details><summary>Unde putem rula soluția?</summary><p>Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare.</p></details>
