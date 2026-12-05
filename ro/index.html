@@ -45,24 +45,13 @@
   "@type": "SoftwareApplication",
   "name": "TVL Data Connector",
   "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Cloud, on premise, hibrid",
-  "description": "Conectează ERP, CRM, baze de date și documente. Oferă TVL Data Chatbot și asistenților AI aprobați acces controlat la datele companiei.",
+  "description": "TVL Data Connector sincronizează datele din ERP, CRM și documente și verifică ce înregistrări poate accesa fiecare utilizator. TVL Data Chatbot folosește aceste înregistrări pentru a răspunde la întrebări.",
   "provider": {
-    "@type": "Organization",
-    "name": "TVL Tech",
-    "url": "https://tvl.tech/",
-    "logo": "https://data.tvl.tech/favicon.svg",
-    "areaServed": [
-      "LU",
-      "RO",
-      "US",
-      "EU"
-    ]
+    "@id": "https://www.tvl.tech/#organization"
   },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock"
-  }
+  "@id": "https://data.tvl.tech/#software",
+  "url": "https://data.tvl.tech/ro/",
+  "image": "https://data.tvl.tech/images/tvl-data-connector-preview-v2.png"
 }
   </script>
 
@@ -105,7 +94,11 @@
         "text": "Alegem o întrebare de business și sursele necesare. Agreăm scopul, criteriile de acceptare, bugetul și calendarul înainte de implementare."
       }
     }
-  ]
+  ],
+  "@id": "https://data.tvl.tech/ro/#faq",
+  "about": {
+    "@id": "https://data.tvl.tech/#software"
+  }
 }
   </script>
 
@@ -115,7 +108,7 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "TVL Tech",
-  "url": "https://tvl.tech/",
+  "url": "https://www.tvl.tech/",
   "logo": "https://data.tvl.tech/favicon.svg",
   "description": "Echipa din spatele TVL Data Connector. Inginerie software, implementare AI și formare, în București și Luxemburg.",
   "areaServed": [
@@ -123,10 +116,6 @@
     "Romania",
     "United States",
     "European Union"
-  ],
-  "sameAs": [
-    "https://tvltech.lu",
-    "https://academy.tvl.tech"
   ],
   "knowsAbout": [
     "change data capture",
@@ -136,7 +125,8 @@
     "data lakes",
     "BigQuery",
     "AI agents"
-  ]
+  ],
+  "@id": "https://www.tvl.tech/#organization"
 }
   </script>
 
@@ -192,7 +182,7 @@
     </div>
     <a class="connector-map" href="/images/connector-map-v2.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/connector-map-v2.webp" width="1796" height="918"><img class="slide-art" src="/images/connector-map-v2.gif" width="1280" height="720" alt="Diagrama surselor de date, a permisiunilor și a asistenților AI" fetchpriority="high"></picture></a>
 
-    <p class="deck-flow-note">Conectorul sincronizează și pregătește datele. TVL Data Chatbot și ceilalți asistenți AI aprobați le folosesc pentru a răspunde la întrebări.</p>
+    <p class="deck-flow-note">TVL Data Connector sincronizează datele din ERP, CRM și documente și verifică ce înregistrări poate accesa fiecare utilizator. TVL Data Chatbot folosește aceste înregistrări pentru a răspunde la întrebări.</p>
   </div>
 </section>
 
@@ -201,7 +191,7 @@
     <div class="section-tag">ECHIPA</div>
     <h2 class="section-h2">TVL Tech</h2>
     <p class="deck-intro">Echipa din spatele TVL Data Connector. Inginerie software, implementare AI și formare, în București și Luxemburg.</p>
-    <p>ISO/IEC 27001 · ISO 9001</p></div><img class="slide-art team-photo" src="/images/tvl-team.webp" width="1117" height="1200" alt="Echipa TVL Tech" loading="lazy"></div>
+    <p><a href="https://www.tvl.tech/iso-certifications">Certificările TVL Tech (ISO/IEC 27001 · ISO 9001)</a></p></div><img class="slide-art team-photo" src="/images/tvl-team.webp" width="1117" height="1200" alt="Echipa TVL Tech" loading="lazy"></div>
     <div class="deck-grid">
         <article class="deck-card"><h3>Integrăm</h3><p>Conectăm ERP, CRM, baze de date și platforme de documente.</p></article>
         <article class="deck-card"><h3>Construim</h3><p>Dezvoltăm aplicații și agenți AI care folosesc datele aprobate ale companiei.</p></article>
