@@ -27,7 +27,7 @@ No build tools, bundler, or package manager — open `index.html` in a browser a
 
 ## Page structure (both languages, in order)
 
-Hero → sources → synchronization → TVL Data Chatbot → CEO and Board examples → governance → recovery → rollout → pilot criteria → pricing → TVL Tech → FAQ → contact → footer.
+Hero → TVL Tech → sources → synchronization → TVL Data Chatbot → illustrative example → governance → recovery → CEO and Board → FAQ → contact → footer.
 
 Product positioning and content follow the December 2026 TVL Data Connector deck.
 

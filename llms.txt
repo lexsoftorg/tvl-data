@@ -4,9 +4,7 @@
 
 - [English](https://data.tvl.tech/)
 - [Română](https://data.tvl.tech/ro/)
-- [Supported sources](https://data.tvl.tech/#sources): ERP, CRM, databases, storage, documents, web and analytics. Connection methods and permissions are verified during assessment.
+- [Supported sources](https://data.tvl.tech/#sources): ERP, CRM, databases, storage, documents, web and analytics. Compatibility depends on the system version, permissions and connection method.
 - [TVL Data Chatbot](https://data.tvl.tech/#agents): local AI assistant that can answer using the data each user is permitted to see. Approved assistants can connect according to the deployment.
 - [Data protection and governance](https://data.tvl.tech/#sovereignty): data minimization, masking, encryption in transit and traceability. Choose where to deploy and retain your keys.
-- [Pilot acceptance](https://data.tvl.tech/#pilot): accuracy, data freshness, access controls and recovery.
-- [Pricing](https://data.tvl.tech/#pricing): implementation, license and maintenance; infrastructure, AI models and third-party licenses are listed separately.
 - [30 minutes with Alexandru Dan](https://data.tvl.tech/#contact): alex@tvl.tech.
