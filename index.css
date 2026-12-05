@@ -2071,3 +2071,13 @@ nav:not(.scrolled) .hamburger span { background:#302724; }
 .executive-questions { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; padding-left:1.6em; margin-top:28px; }
 .executive-questions li::marker { color:#b72f20; font-weight:700; }
 @media(max-width:700px) { .executive-questions { grid-template-columns:1fr; gap:18px; } }
+.contact-portrait {
+  display:block;
+  width:clamp(104px,12vw,152px);
+  height:auto;
+  aspect-ratio:1;
+  object-fit:cover;
+  object-position:center 30%;
+  border-radius:50%;
+  margin:0 auto 20px;
+}
