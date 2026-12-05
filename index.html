@@ -8,25 +8,24 @@
   <meta name="theme-color" content="#ff4a3d">
   <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="/images/architecture-static.webp" fetchpriority="high">
-  <title>TVL Data Transfer | The Sovereign Data Layer for AI</title>
-  <meta name="description" content="Near real time change data capture from SAP, Oracle and SQL Server into your data lake, database or warehouse, refined and served to AI agents via MCP. Your data, your keys, your region.">
-  <meta property="og:title" content="TVL Data Transfer: The Sovereign Data Layer for AI">
-  <meta property="og:description" content="Any source to any AI agent, governed and ready. CDC into your lake, database or warehouse, refined and auditable, queried through an MCP server. EU AI Act and GDPR aligned.">
+  <title>TVL Data Connector | Controlled AI access to enterprise data</title>
+  <meta name="description" content="Connect ERP, CRM, databases and documents. Give TVL Data Chatbot and approved AI assistants controlled access to company data.">
+  <meta property="og:title" content="TVL Data Connector | Controlled AI access to enterprise data">
+  <meta property="og:description" content="Connect ERP, CRM, databases and documents. Give TVL Data Chatbot and approved AI assistants controlled access to company data.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://data.tvl.tech/">
   <meta property="og:image" content="https://data.tvl.tech/images/architecture-static.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="TVL Data Transfer architecture: enterprise sources through the engine into your target, served to AI agents via an MCP server.">
+  <meta property="og:image:alt" content="From enterprise systems to approved AI assistants">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ro_RO">
-  <meta property="og:site_name" content="TVL Data Transfer">
+  <meta property="og:site_name" content="TVL Data Connector">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TVL Data Transfer: The Sovereign Data Layer for AI">
-  <meta name="twitter:description" content="Any source to any AI agent, governed and ready. CDC into your lake, database or warehouse, refined and auditable, queried through an MCP server.">
+  <meta name="twitter:title" content="TVL Data Connector | Controlled AI access to enterprise data">
+  <meta name="twitter:description" content="Connect ERP, CRM, databases and documents. Give TVL Data Chatbot and approved AI assistants controlled access to company data.">
   <meta name="twitter:image" content="https://data.tvl.tech/images/architecture-static.png">
 
   <!-- Canonical + alternates -->
@@ -41,75 +40,107 @@
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "TVL Data Transfer",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Cloud, on premise, hybrid",
-    "description": "The sovereign data layer for AI. Change data capture from enterprise sources into your data lake, database or warehouse, refined across Bronze, Silver and Gold and queried by AI agents through an MCP server. EU AI Act and GDPR aligned.",
-    "provider": {
-      "@type": "Organization",
-      "name": "TVL Tech",
-      "url": "https://tvl.tech/",
-      "logo": "https://data.tvl.tech/favicon.svg",
-      "areaServed": ["LU", "RO", "US", "EU"]
-    },
-    "offers": {
-      "@type": "Offer",
-      "availability": "https://schema.org/InStock"
-    }
-  }
-  </script>
-
-  <!-- FAQ structured data (rich results + AI answer engines) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "en",
-    "mainEntity": [
-      { "@type": "Question", "name": "Which sources and targets do you support?", "acceptedAnswer": { "@type": "Answer", "text": "Enterprise sources such as SAP, Oracle, SQL Server, DB2, Postgres, data lakes and files, captured log based or trigger based. Targets are yours to choose: BigQuery, Postgres, MySQL, Oracle, Splunk, Elasticsearch and other lakes, databases and warehouses, refined across Bronze, Silver and Gold. Any source to any target." } },
-      { "@type": "Question", "name": "Does it disrupt our source systems?", "acceptedAnswer": { "@type": "Answer", "text": "No. It reads from the change stream rather than scraping whole tables, and never rewrites your applications. We do one clean bulk load of history, then a continuous live sync on top, while your systems keep running throughout." } },
-      { "@type": "Question", "name": "Where does our data live, and who holds the keys?", "acceptedAnswer": { "@type": "Answer", "text": "Wherever you decide: EU regions, on premise, or your own cloud. You keep your infrastructure and your encryption keys; we operate the pipeline while you keep control. Every hop is logged for full, auditable lineage." } },
-      { "@type": "Question", "name": "How do AI agents consume the data?", "acceptedAnswer": { "@type": "Answer", "text": "Through an MCP server, your agents query the governed Gold tier data directly. They run in the US, the EU or on premise, and every answer is traceable to real, prepared, auditable records." } },
-      { "@type": "Question", "name": "Is it reliable at scale?", "acceptedAnswer": { "@type": "Answer", "text": "Every batch is tracked in a transaction and retried through outages, so delivery resumes where it stopped with nothing dropped. Peak sustained throughput on our reference deployment is 22,000 rows per second, and it scales from 2 to thousands of nodes." } },
-      { "@type": "Question", "name": "Can it sync in both directions without data clashing?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The pipeline runs bidirectional and multi primary, so several systems can write at once. Conflicts are detected on the primary key, changed data, or a timestamp or version column, then resolved with a deterministic strategy such as newer wins, or flagged for manual review, and you set the rule per table." } },
-      { "@type": "Question", "name": "How do we start, with a migration or continuous sync?", "acceptedAnswer": { "@type": "Answer", "text": "Either. We scope, build and operate the pipeline end to end: a single migration off a legacy system, a continuous sync between platforms, or a permanent integration layer. Tell us the two systems and we stand up a working pipeline on your own data in weeks, not quarters." } },
-      { "@type": "Question", "name": "Is the sync real time or batch?", "acceptedAnswer": { "@type": "Answer", "text": "Near real time. Change data capture reads each committed change from the log or from triggers as it happens, not on a nightly schedule. Every change is tracked in a transaction and delivered in order, so your target stays current while your source systems keep running." } }
-    ]
-  }
-  </script>
-
-  <!-- Organization (entity grounding for search + AI answer engines) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TVL Data Connector",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Cloud, on premise, hybrid",
+  "description": "Connect ERP, CRM, databases and documents. Give TVL Data Chatbot and approved AI assistants controlled access to company data.",
+  "provider": {
     "@type": "Organization",
     "name": "TVL Tech",
     "url": "https://tvl.tech/",
     "logo": "https://data.tvl.tech/favicon.svg",
-    "description": "TVL Tech builds the sovereign data layer for AI: it moves enterprise data from any source to any target and serves it to AI agents, governed and ready, in the EU or on premise.",
-    "areaServed": ["Luxembourg", "Romania", "United States", "European Union"],
-    "sameAs": ["https://tvltech.lu", "https://academy.tvl.tech"],
-    "knowsAbout": ["change data capture", "data sovereignty", "EU AI Act", "Model Context Protocol", "data lakes", "BigQuery", "AI agents"]
+    "areaServed": [
+      "LU",
+      "RO",
+      "US",
+      "EU"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock"
   }
+}
   </script>
 
-  <!-- VideoObject for the architecture animation (video search + AI grounding) -->
+  <!-- FAQ structured data (rich results + AI answer engines) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    "name": "How TVL Data Transfer moves enterprise data to AI agents",
-    "description": "Animated architecture overview: enterprise sources (SAP, Oracle, SQL Server, DB2, APIs, files) flow through the TVL Data Transfer engine into your target (BigQuery, Postgres, MySQL, MongoDB and more), then an MCP server serves the governed data to AI agents.",
-    "thumbnailUrl": "https://data.tvl.tech/images/architecture-static.png",
-    "contentUrl": "https://data.tvl.tech/images/architecture.mp4",
-    "uploadDate": "2026-08-07",
-    "inLanguage": "en"
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between TVL Data Connector and TVL Data Chatbot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The connector connects the systems and controls access. The chatbot answers questions using the data the user is allowed to see."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can we run it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose EU cloud regions, your own cloud or on premises. You retain control of the infrastructure and encryption keys."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we verify an answer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the underlying source records and the matching rules. The pilot compares answers against agreed reference reports."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose a business question and the sources needed to answer it. We agree on the scope, acceptance criteria, budget and timeline before implementation."
+      }
+    }
+  ]
+}
   </script>
-  <link rel="stylesheet" href="index.css">
+
+  <!-- Organization (entity grounding for search + AI answer engines) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "TVL Tech",
+  "url": "https://tvl.tech/",
+  "logo": "https://data.tvl.tech/favicon.svg",
+  "description": "The team behind TVL Data Connector. Enterprise software engineering, AI implementation and training in Bucharest and Luxembourg.",
+  "areaServed": [
+    "Luxembourg",
+    "Romania",
+    "United States",
+    "European Union"
+  ],
+  "sameAs": [
+    "https://tvltech.lu",
+    "https://academy.tvl.tech"
+  ],
+  "knowsAbout": [
+    "change data capture",
+    "data sovereignty",
+    "EU AI Act",
+    "Model Context Protocol",
+    "data lakes",
+    "BigQuery",
+    "AI agents"
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="index.css?v=connector-20261205">
 </head>
 <body>
 
@@ -135,7 +166,7 @@
   </button>
   <div class="nav-links" id="nav-links">
     <a href="https://tvl.tech" target="_blank" rel="noopener">TVL Tech</a>
-    <a href="#challenge">Challenge</a>
+    <a href="#board">CEO and Board</a>
     <a href="#how">How it works</a>
     <a href="#sources">Sources</a>
     <a href="#reliability">Reliability</a>
@@ -143,7 +174,7 @@
       <a href="/" class="active" hreflang="en" aria-current="true">EN</a>
       <a href="/ro/" hreflang="ro" aria-label="Switch to Romanian">RO</a>
     </span>
-    <a href="#contact" class="btn-nav">Book a scoping call</a>
+    <a href="#contact" class="btn-nav">Book a 30-minute discussion</a>
   </div>
 </nav>
 
@@ -152,125 +183,48 @@
 <!-- ── HERO ── -->
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-pill"><span class="dot"></span>In production</div>
-    <div class="hero-label">Data Sovereignty · AI · TVL Tech</div>
-    <h1>We build the <span>Sovereign Data Layer</span> for AI</h1>
-    <p>We prepare enterprise data for AI, governed and ready.<br>Keep it sovereign when you need to, and run your AI wherever you choose.</p>
+    <div class="hero-label">TVL Tech</div>
+    <h1>TVL Data <span>Connector</span></h1>
+    <p><strong>Controlled AI access to enterprise data</strong><br>Connect ERP, CRM, databases and documents. Give AI assistants access only to the company data each user is allowed to see.</p>
     <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Book a scoping call</a>
+      <a href="#contact" class="btn-primary">Book a 30-minute discussion</a>
       <a href="#how" class="btn-ghost">See how it works</a>
     </div>
-    <figure class="hero-architecture">
-      <video class="motion" autoplay muted loop playsinline width="1280" height="720" poster="images/architecture-static.webp" aria-label="TVL Data Transfer architecture: source systems (SAP, Oracle, SQL Server, IBM DB2, APIs, documents) flow through the TVL Data Transfer engine into target databases (PostgreSQL, MySQL, MongoDB, BigQuery); an MCP server then serves the data to AI agents.">
-        <source src="images/architecture.webm" type="video/webm">
-        <source src="images/architecture.mp4" type="video/mp4">
-      </video>
-      <img class="static" src="images/architecture-static.webp" width="1280" height="720" alt="TVL Data Transfer architecture: source systems (SAP, Oracle, SQL Server, IBM DB2, APIs, documents) flow through the TVL Data Transfer engine into target databases (PostgreSQL, MySQL, MongoDB, BigQuery); an MCP server then serves the data to AI agents.">
-    </figure>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="num">Any to any</div>
-        <div class="lbl">Any source to any AI agent, through one layer</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">22,000</div>
-        <div class="lbl">Rows / second sustained on our reference deployment</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">EU · on premise</div>
-        <div class="lbl">You choose where data lives and where AI runs</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">In production</div>
-        <div class="lbl">Live today, powering enterprise AI agents</div>
-      </div>
-    </div>
+    <ol class="deck-flow" aria-label="From enterprise systems to approved AI assistants">
+      <li><strong>Your systems</strong><span>ERP · CRM · Databases · Storage · Documents</span></li>
+      <li><strong>TVL Data Connector</strong><span>Synchronization · Data preparation · Permissions</span></li>
+      <li><strong>Approved AI assistants</strong><span>TVL Data Chatbot · Claude · ChatGPT · Gemini · Copilot</span></li>
+    </ol>
+    <p class="deck-flow-note">The connector synchronizes and prepares data. TVL Data Chatbot and other approved AI assistants use it to answer questions.</p>
   </div>
 </section>
 
-<!-- ── CREDIBILITY STRIP ── -->
-<section class="cred-strip" aria-label="Proven with">
+<div class="deck-anchor" id="challenge"></div>
+<div class="deck-anchor" id="works-with"></div>
+<section class="deck-section" id="sources">
   <div class="container">
-    <span class="cred-label">Proven where it matters</span>
-    <span class="cred-item">European Commission · EBSI</span>
-    <span class="cred-item">DataDiggers</span>
-    <span class="cred-item">NATO DIANA</span>
-  </div>
-</section>
-
-<!-- ── THE CHALLENGE ── -->
-<section class="problema" id="challenge">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">The challenge</span>
-      <h2 class="section-h2">AI needs your data. You set the rules.</h2>
-      <p>Data is scattered across SAP, Oracle, Postgres, lakes and files. Every system is its own silo, raw and inconsistent, so your agents cannot safely rely on it.</p>
-    </div>
-    <div class="pain-grid">
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-        <p>Your data lives everywhere, in dozens of systems that were never designed to talk to each other.</p>
-      </div>
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 L22 20 H2 Z"/><line x1="12" y1="9" x2="12" y2="14"/><line x1="12" y1="17" x2="12" y2="17"/></svg></div>
-        <p>It arrives raw and inconsistent, so agents built on top of it produce answers you cannot trust.</p>
-      </div>
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="4.5"/><path d="M11.2 11.2 L20 20"/><path d="M17.5 17.5 l2 -2"/><path d="M15 20 l2 -2"/></svg></div>
-        <p>Where data lives and where AI runs stays your decision, free of vendor lock in.</p>
-      </div>
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 l8 3 v6 c0 5 -4 8 -8 9 c-4 -1 -8 -4 -8 -9 V6 Z"/><path d="M8.5 12 l2.5 2.5 L15.5 10"/></svg></div>
-        <p>The EU AI Act and GDPR require residency, auditability and lineage you can prove.</p>
-      </div>
+    <div class="section-tag">INTEGRATION</div>
+    <h2 class="section-h2">Connect the systems you already use</h2>
+    <p class="deck-intro">During the technical assessment, we verify software versions, permissions and connection methods.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>ERP</h3><p>SAP, Oracle, Odoo, Dynamics / Navision. Connect through APIs, databases or exports.</p></article>
+        <article class="deck-card"><h3>CRM</h3><p>Salesforce, Dynamics 365, HubSpot and Pipedrive. Use APIs or exports where supported.</p></article>
+        <article class="deck-card"><h3>Databases</h3><p>SQL Server, PostgreSQL, MySQL and DB2. Load existing records, then synchronize changes.</p></article>
+        <article class="deck-card"><h3>Storage</h3><p>Google Drive, SharePoint, OneDrive and Dropbox. Synchronize folders and metadata within granted permissions.</p></article>
+        <article class="deck-card"><h3>Documents</h3><p>Word, Excel, PDF and PowerPoint. Extract text and tables from supported files.</p></article>
+        <article class="deck-card"><h3>Web and analytics</h3><p>Websites, web services and Google Analytics. Use APIs or scheduled extraction.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── SOVEREIGNTY ── -->
-<section class="de-ce-acum" id="sovereignty">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Sovereignty, defined</span>
-      <h2 class="section-h2">Sovereign when you need it</h2>
-      <p>Sovereignty is a choice you architect. We build for data residency in the EU or on premise, under your keys and in your jurisdiction, aligned with the EU AI Act, GDPR and Gaia-X.</p>
-    </div>
-    <div class="urgenta-grid">
-      <div class="urgenta-card fade-in">
-        <h3>You choose where data lives</h3>
-        <p>EU regions, on premise, air gapped, or your own cloud. Your architecture and your decision, never forced into a single vendor's estate.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>You hold the keys</h3>
-        <p>The pipeline runs on infrastructure you control, in your jurisdiction, with the encryption keys in your hands. We operate it; the data and the keys stay yours.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Auditable, end to end</h3>
-        <p>Every hop is logged and inspectable, for full lineage from source record to the answer an agent gives.</p>
-      </div>
-    </div>
-    <div class="standards-band fade-in">
-      <span class="standards-chip">EU AI Act</span>
-      <span class="standards-chip">GDPR</span>
-      <span class="standards-chip">Data residency</span>
-      <span class="standards-chip">Auditable lineage</span>
-      <span class="standards-chip">Encrypted in transit</span>
-      <span class="standards-chip">Customer held keys</span>
-      <span class="standards-chip">Gaia-X aligned</span>
-    </div>
-    <div class="urgenta-cta fade-in">
-      <a class="btn-primary" href="#contact">Talk to us about your sovereignty requirements</a>
-    </div>
-  </div>
-</section>
-
-<!-- ── HOW IT WORKS ── -->
+<div class="deck-anchor" id="capabilities"></div>
+<div class="deck-anchor" id="refinement"></div>
 <section class="cum" id="how">
   <div class="container">
     <div class="section-title-center fade-in">
       <span class="red-label">How it works</span>
       <h2 class="section-h2">Capture, route and deliver, in the right order</h2>
-      <p>A change data capture pipeline that never rewrites your applications and never scrapes whole tables.</p>
+      <p>For compatible databases, TVL Data Transfer captures committed changes as the synchronization layer of TVL Data Connector.</p>
     </div>
     <div class="steps-grid">
       <div class="step-card fade-in">
@@ -295,430 +249,136 @@
   </div>
 </section>
 
-<!-- ── SOURCES ── -->
-<section class="sprint-focus" id="sources">
+<section class="deck-section" id="agents">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <h2 class="section-h2">SAP, Oracle and SQL Server into your data lake or warehouse</h2>
-      <p>Land data in the target you choose: a data lake, a database or a warehouse such as BigQuery, Postgres, MySQL, Oracle, Splunk or Elasticsearch. Change data capture does one clean load of history, then a near real time live feed, while your source systems keep running.</p>
-    </div>
-
-    <div class="flow-diagram fade-in">
-      <div class="flow-node">
-        <div class="flow-kicker">Sources</div>
-        <div class="flow-title">Enterprise systems</div>
-        <div class="flow-sub">SAP tables, Oracle change logs, Postgres, files and more</div>
-      </div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-node is-core">
-        <div class="flow-kicker">Pipeline</div>
-        <div class="flow-title">TVL Data Transfer</div>
-        <div class="flow-sub">Log based or trigger based capture, transformed in flight</div>
-      </div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-node">
-        <div class="flow-kicker">Target</div>
-        <div class="flow-title">Your lake or warehouse</div>
-        <div class="flow-sub">BigQuery, Postgres, MySQL, Oracle, Splunk, Elasticsearch and more. Keys and types preserved</div>
-      </div>
-    </div>
-
-    <div class="sprint-top-grid" style="grid-template-columns:1fr;margin-top:24px;">
-      <div class="sprint-overview-card fade-in">
-        <span class="sprint-mini-label">What lands in your target</span>
-        <div class="sprint-overview-notes" style="margin-top:0;padding-top:0;border-top:0;">
-          <div class="sprint-overview-note">
-            <strong>Reads SAP tables, Oracle change logs and more</strong>
-            <p>Log based or trigger based capture, whichever fits the source.</p>
-          </div>
-          <div class="sprint-overview-note">
-            <strong>Preserves keys, data types and relationships</strong>
-            <p>Your model arrives with keys, types and relationships intact.</p>
-          </div>
-          <div class="sprint-overview-note">
-            <strong>Bulk load for history, then continuous sync</strong>
-            <p>One clean backfill, then a live change feed on top.</p>
-          </div>
-          <div class="sprint-overview-note">
-            <strong>Lands analytics ready tables in your target</strong>
-            <p>Ready for reporting and for your AI agents, right where you already work.</p>
-          </div>
-        </div>
-      </div>
+    <div class="section-tag">LOCAL AI ASSISTANT</div>
+    <h2 class="section-h2">TVL Data Chatbot</h2>
+    <p class="deck-intro">Ask questions across your company’s systems. The chatbot can run in an environment you control.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Which closed deals have no matching invoice?</h3><p>Illustrative example: the chatbot checks Salesforce opportunities against SAP invoices and shows the records behind the answer.</p></article>
+        <article class="deck-card"><h3>Keep access within each role</h3><p>The chatbot can only use data the user has permission to see. Review the source records and the rules used to match deals to invoices.</p></article>
+        <article class="deck-card"><h3>Connect the AI tools you approve</h3><p>Use TVL Data Chatbot or approved assistants such as Claude, ChatGPT, Gemini and Copilot. The access method depends on the assistant and the deployment.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── DATA REFINEMENT (MEDALLION) ── -->
-<section class="cum" id="refinement" style="background:#fff;">
+<section class="deck-section" id="board">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Data refinement</span>
-      <h2 class="section-h2">Medallion architecture, from raw capture to business ready tables</h2>
-      <p>Every layer lives in your own target system, versioned and auditable.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card tier-bronze fade-in">
-        <div class="step-num">01</div>
-        <span class="tier-badge">Bronze</span>
-        <h3>Raw, as it lands</h3>
-        <p>Every source record captured exactly as it arrives, nothing lost. The immutable record of what happened.</p>
-      </div>
-      <div class="step-card tier-silver fade-in">
-        <div class="step-num">02</div>
-        <span class="tier-badge">Silver</span>
-        <h3>Cleaned and conformed</h3>
-        <p>Deduplicated, typed and joined into one consistent model across every source system.</p>
-      </div>
-      <div class="step-card tier-gold fade-in">
-        <div class="step-num">03</div>
-        <span class="tier-badge">Gold</span>
-        <h3>Business ready</h3>
-        <p>Aggregated, modelled tables that power reporting and the answers your AI agents give.</p>
-      </div>
+    <div class="section-tag">CEO AND BOARD</div>
+    <h2 class="section-h2">What can you ask your company data?</h2>
+    <p class="deck-intro">Sample questions for CEOs and boards. Answers depend on available sources and permissions.</p>
+    <ol class="deck-questions">
+      <li>Which customers generate high revenue but low profit after discounts and returns?</li>
+      <li>What is our financial exposure to our ten largest business partners across subsidiaries?</li>
+      <li>Where did we lose sales to stockouts while other warehouses still had stock?</li>
+      <li>Which product lines or plants saw the biggest decline in operating margin?</li>
+      <li>Which high-risk contracts expire or renew automatically in the next two quarters?</li>
+      <li>How did revenue and profit per employee change by division compared with last year?</li>
+      <li>Which initiatives approved by the board are over budget or behind schedule?</li>
+      <li>How much do we depend on a single supplier where alternatives exist?</li>
+      <li>Which strategic customers cut orders by more than 15% versus the same period last year?</li>
+      <li>How would a 10% rise in a raw material price affect margin by sales channel?</li>
+    </ol>
+  </div>
+</section>
+
+<section class="deck-section" id="sovereignty">
+  <div class="container">
+    <div class="section-tag">DATA PROTECTION AND GOVERNANCE</div>
+    <h2 class="section-h2">Set the rules before agents get access</h2>
+    <p class="deck-intro">Choose an EU cloud region, your own cloud or an on-premises deployment. You control the infrastructure and retain the encryption keys.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Select and minimize data</h3><p>Define roles and rules by table, column and row. Send each destination only the data it needs.</p></article>
+        <article class="deck-card"><h3>Mask and protect sensitive data</h3><p>Apply masking or anonymization by data type before giving AI access. Use encrypted transfers and HTTPS according to the deployed configuration.</p></article>
+        <article class="deck-card"><h3>Trace and verify results</h3><p>Use lineage and logs to trace data from source to result. Review sources, train users and require human validation for consequential decisions.</p></article>
+        <article class="deck-card"><h3>Assess the intended use</h3><p>Review applicable obligations before launch. Assess recruiting and employee evaluation separately.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── WHAT IT HANDLES ── -->
-<section class="customizat" id="capabilities">
+<section class="deck-section" id="reliability">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">What it handles</span>
-      <h2 class="section-h2">Built for complex, real world estates</h2>
-      <p>Table level control: sync one table in one direction and another in both, inside the same pipeline. Pick the columns, rows and direction per table.</p>
-    </div>
-    <div class="capability-grid fade-in">
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Change data capture (CDC)</strong>: reads the change stream at commit, without scanning whole tables</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Bidirectional and multi primary</strong>: sync both ways, many writers at once</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Transform, filter and mask in flight</strong>: map, enrich, split or merge rows and columns</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>SQL lookups and scripted rules</strong>: enrich or reshape with your own logic, per table</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Deterministic conflict resolution</strong>: newer wins, timestamp or version aware, or flagged for manual review</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Rule based routing</strong>: by table, column, row or your own logic</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Transactional, resumable delivery</strong>: batched, compressed, applied in commit order, throttled</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Secure over HTTPS</strong>: safe through firewalls, with no open database ports</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Near real time or scheduled</strong>: push or pull across WAN and LAN, or on a cadence</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>On premises, cloud or hybrid</strong>: scales from 2 to thousands of nodes</span></div>
+    <div class="section-tag">RECOVERY</div>
+    <h2 class="section-h2">Resume after a connection outage</h2>
+    <p class="deck-intro">TVL Data Connector tracks batches and resumes from the last confirmed batch.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Connected</h3><p>Changes arrive in transaction order.</p></article>
+        <article class="deck-card"><h3>Disconnected</h3><p>Undelivered batches stay queued.</p></article>
+        <article class="deck-card"><h3>Reconnected</h3><p>Delivery resumes. We verify the destination.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── WORKS WITH ── -->
-<section class="cum" id="works-with" style="background:#fff;">
+<section class="deck-section" id="process">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Works with</span>
-      <h2 class="section-h2">Connects to the systems you already run</h2>
-      <p>Read from and write to the platforms your business depends on, across relational, NoSQL, cloud, files and APIs.</p>
-    </div>
-    <div class="logo-grid fade-in">
-      <span class="logo-chip">SAP</span>
-      <span class="logo-chip">Oracle</span>
-      <span class="logo-chip">SQL Server</span>
-      <span class="logo-chip">IBM DB2</span>
-      <span class="logo-chip">PostgreSQL</span>
-      <span class="logo-chip">MySQL</span>
-      <span class="logo-chip">MongoDB</span>
-      <span class="logo-chip">BigQuery</span>
-      <span class="logo-chip">Splunk</span>
-      <span class="logo-chip">Elasticsearch</span>
-      <span class="logo-chip">Files</span>
-      <span class="logo-chip">APIs</span>
+    <div class="section-tag">WHAT THE TVL PROPOSAL COVERS</div>
+    <h2 class="section-h2">From first discussion to rollout</h2>
+    <p class="deck-intro">One project covers source integration, preparation and controlled AI access. We agree on hosting and access rules with you.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Initial assessment</h3><p>Map data sources, business questions and access restrictions.</p></article>
+        <article class="deck-card"><h3>Pilot proposal</h3><p>Agree on deliverables, budget, timeline and acceptance criteria.</p></article>
+        <article class="deck-card"><h3>Implementation and validation</h3><p>Connect the sources and verify results with your team against reference reports.</p></article>
+        <article class="deck-card"><h3>Rollout decision</h3><p>Share the results and estimate the work to connect the next sources.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── RELIABILITY & SCALE ── -->
-<section class="de-ce" id="reliability">
+<div class="deck-anchor" id="compare"></div>
+<div class="deck-anchor" id="engage"></div>
+<section class="deck-section" id="pilot">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Reliability &amp; scale</span>
-      <h2 class="section-h2">Every batch tracked, every row delivered</h2>
-    </div>
-    <div class="metric-hero fade-in" style="margin-bottom:24px;">
-      <div>
-        <div class="metric-num">22,000</div>
-        <div class="metric-unit">rows / second</div>
-      </div>
-      <div class="metric-copy">
-        <h3>Peak sustained throughput</h3>
-        <p>Measured on our own reference deployment, running continuously under production load.</p>
-      </div>
-    </div>
-    <div class="urgenta-grid" style="grid-template-columns:repeat(2,1fr);">
-      <div class="urgenta-card fade-in">
-        <h3>Durable by default</h3>
-        <p>Every batch is tracked in a transaction and retried through outages, so delivery resumes exactly where it stopped, with nothing dropped.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Scales horizontally</h3>
-        <p>Parallel channels and clustered nodes move data fast, with proven deployments spanning thousands of nodes.</p>
-      </div>
+    <div class="section-tag">PILOT ACCEPTANCE</div>
+    <h2 class="section-h2">Pilot acceptance criteria</h2>
+    <p class="deck-intro">We agree on the sources, business questions and measurable targets before testing.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Accuracy</h3><p>The answer matches the reference report.</p></article>
+        <article class="deck-card"><h3>Data freshness</h3><p>Source-to-destination delay stays within the agreed limit.</p></article>
+        <article class="deck-card"><h3>Access controls</h3><p>Users without permission cannot see restricted data.</p></article>
+        <article class="deck-card"><h3>Recovery</h3><p>Changes reach the destination after a simulated connection outage.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── AI AGENTS AT WORK ── -->
-<section class="avantaje" id="agents">
+<section class="deck-section" id="pricing">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">AI agents at work</span>
-      <h2 class="section-h2">Agents that answer from data you can trust</h2>
-      <p>Through an MCP server, your agents query the governed Gold tier: curated, business ready data that agents can rely on, so answers stay trustworthy and traceable. Run them in the US, the EU or on premise.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card fade-in">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8M8 8h5M8 16h6"/></svg>
-        </div>
-        <h3>Answer across every system</h3>
-        <p>Agents respond on live records unified from every source, always current.</p>
-      </div>
-      <div class="feature-card fade-in">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-        </div>
-        <h3>Draft quotes, assign SAP codes</h3>
-        <p>Draft quotes and assign SAP codes directly from prepared data, work that once needed a specialist.</p>
-      </div>
-      <div class="feature-card fade-in">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Every answer traceable</h3>
-        <p>Governed answers that trace back to real, prepared, auditable data, wherever your AI runs.</p>
-      </div>
+    <div class="section-tag">PRICING</div>
+    <h2 class="section-h2">How the proposal is priced</h2>
+    <p class="deck-intro">Infrastructure, AI models and third-party licenses are listed separately.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Implementation</h3><p>Source assessment, connector setup, data preparation, AI access and acceptance testing.</p></article>
+        <article class="deck-card"><h3>License</h3><p>The proposal lists included sources, connectors and limits on data volume or sync frequency.</p></article>
+        <article class="deck-card"><h3>Maintenance</h3><p>Monitoring, support and updates. The contract sets support hours and response times.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── HOW WE COMPARE ── -->
-<section class="cum" id="compare" style="background:var(--light-bg);">
+<section class="deck-section" id="track-record">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">How we compare</span>
-      <h2 class="section-h2">The same job, done three ways</h2>
+    <div class="section-tag">THE TEAM</div>
+    <h2 class="section-h2">TVL Tech</h2>
+    <p class="deck-intro">The team behind TVL Data Connector. Enterprise software engineering, AI implementation and training in Bucharest and Luxembourg.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Connect</h3><p>Integrate ERP, CRM, databases and document platforms.</p></article>
+        <article class="deck-card"><h3>Build</h3><p>Develop AI applications and agents that use approved company data.</p></article>
+        <article class="deck-card"><h3>Train</h3><p>TVL Academy trains teams on AI assistants and workflow automation.</p></article>
     </div>
-    <div class="compare-grid">
-      <div class="compare-card fade-in">
-        <h3>In house or open source stack</h3>
-        <p>Full control, though slow to build and demanding to run. You assemble the log readers, message bus and sink connectors yourself, and bidirectional sync, conflict resolution and lineage are all yours to engineer and maintain.</p>
-      </div>
-      <div class="compare-card fade-in">
-        <h3>Single cloud service</h3>
-        <p>Quick to launch, then hard to leave: it ties you to one cloud and one estate. Usually one directional, light on transformation, and often blind to SAP, Oracle and mainframe sources. Your data and keys live in the vendor's control plane.</p>
-      </div>
-      <div class="compare-card is-winner fade-in">
-        <span class="compare-badge">TVL Data Transfer</span>
-        <h3>Any source to any target</h3>
-        <p>SAP, Oracle and DB2 included, bidirectional, hosted in the EU or on premise with your own keys. One layer lands the data, refines it across Bronze, Silver and Gold, and serves it to your AI agents, with auditable lineage end to end.</p>
-      </div>
-    </div>
-
-    <div class="sov-table-wrap fade-in">
-      <table class="sov-table">
-        <caption class="vh">How TVL Data Transfer compares with an in house or open source stack and a single cloud service, capability by capability.</caption>
-        <thead>
-          <tr>
-            <th scope="col">Capability</th>
-            <th scope="col">In house / OSS stack</th>
-            <th scope="col">Single cloud service</th>
-            <th scope="col" class="col-tvl">TVL Data Transfer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">EU, on premise or air gapped hosting</th><td><span class="cap-part">Partial</span></td><td><span class="cap-no">No</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">Customer held keys, in your jurisdiction</th><td><span class="cap-part">Partial</span></td><td><span class="cap-no">No</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">SAP · Oracle · DB2 sources</th><td><span class="cap-part">Partial</span></td><td><span class="cap-part">Partial</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">Bidirectional and multi primary sync</th><td><span class="cap-no">DIY</span></td><td><span class="cap-no">No</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">In flight transform, mask and routing</th><td><span class="cap-part">Partial</span></td><td><span class="cap-part">Partial</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">Bronze, Silver and Gold refinement</th><td><span class="cap-part">Partial</span></td><td><span class="cap-part">Partial</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">Governed Gold served to AI agents (MCP)</th><td><span class="cap-no">No</span></td><td><span class="cap-part">Emerging</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-          <tr><th scope="row">Auditable lineage, end to end</th><td><span class="cap-part">Partial</span></td><td><span class="cap-part">Partial</span></td><td class="col-tvl"><span class="cap-yes">Yes</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+    <p class="deck-intro deck-note">Selected work and collaborations: Romstal (AI-assisted matching to SAP codes), Network One Distribution, Brainactive AI (automated survey design) and New Silk Road Network (platform upgrade and data migration). Related ventures: Ocean Enterprise and MediMint.</p>
   </div>
 </section>
 
-<!-- ── TRACK RECORD ── -->
-<section class="trainer" id="track-record">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Track record</span>
-      <h2 class="section-h2" style="text-align:center;">Proven for the European Commission</h2>
-    </div>
-    <div class="record-band fade-in">
-      <div class="record-stat">
-        <div class="num">100+</div>
-        <div class="lbl">Projects delivered</div>
-      </div>
-      <div class="record-stat">
-        <div class="num">6</div>
-        <div class="lbl">Industries</div>
-      </div>
-      <div class="record-stat">
-        <div class="num">3</div>
-        <div class="lbl">Countries · LU, RO, US</div>
-      </div>
-      <div class="record-stat">
-        <div class="num">30</div>
-        <div class="lbl">Person team across AI, blockchain and data</div>
-      </div>
-    </div>
-    <div class="urgenta-grid">
-      <div class="urgenta-card fade-in">
-        <h3>EBSI, for the European Commission</h3>
-        <p>Our CTO designed and audited the smart contracts behind the EU's European Blockchain Services Infrastructure.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Enterprise scale</h3>
-        <p>Our CEO scaled eMAG Marketplace to $1B ARR, and sits in the European Commission's AI Group of Practice.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Trusted &amp; recognised</h3>
-        <p>Trusted by DataDiggers. NATO DIANA mentor and judge. A senior, international team in Luxembourg, Romania and the US.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="deck-section" id="faq"><div class="container"><h2 class="section-h2">Frequently asked questions</h2><div class="deck-faq">
+      <details><summary>What is the difference between TVL Data Connector and TVL Data Chatbot?</summary><p>The connector connects the systems and controls access. The chatbot answers questions using the data the user is allowed to see.</p></details>
+      <details><summary>Where can we run it?</summary><p>Choose EU cloud regions, your own cloud or on premises. You retain control of the infrastructure and encryption keys.</p></details>
+      <details><summary>How do we verify an answer?</summary><p>Check the underlying source records and the matching rules. The pilot compares answers against agreed reference reports.</p></details>
+      <details><summary>How do we start?</summary><p>Choose a business question and the sources needed to answer it. We agree on the scope, acceptance criteria, budget and timeline before implementation.</p></details>
+    </div></div></section>
 
-<!-- ── HOW WE DELIVER (process) ── -->
-<section class="cum" id="process" style="background:var(--light-bg);">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">How we deliver</span>
-      <h2 class="section-h2">From two systems to a live pipeline, in weeks</h2>
-      <p>We scope, build and operate the pipeline end to end, on your own data.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card fade-in">
-        <div class="step-num">01</div>
-        <h3>Scope</h3>
-        <p>We map your two systems, the tables that matter and the shape each target needs. You get a clear plan before anything is built.</p>
-      </div>
-      <div class="step-card fade-in">
-        <div class="step-num">02</div>
-        <h3>Build</h3>
-        <p>We stand up the pipeline on your own data: capture, routing and refinement, with one clean load of history and a live feed on top.</p>
-      </div>
-      <div class="step-card fade-in">
-        <div class="step-num">03</div>
-        <h3>Operate</h3>
-        <p>We run it end to end, with monitoring, automatic retries and auditable lineage, so it keeps delivering as your estate changes.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── HOW WE ENGAGE ── -->
-<section class="de-ce" id="engage">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Engage</span>
-      <h2 class="section-h2">One migration, or a live data backbone</h2>
-      <p>Start small and grow, or hand us the whole thing. Three ways to work together.</p>
-    </div>
-    <div class="urgenta-grid">
-      <div class="urgenta-card fade-in">
-        <h3>Scoped pilot</h3>
-        <p>A fixed-scope proof on your own data, so you see it working before you commit to more.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Framework contract</h3>
-        <p>An agreed framework to roll the pipeline out across systems and teams as you grow.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Managed service</h3>
-        <p>We operate the pipeline for you, end to end, as an ongoing managed service.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── FAQ ── -->
-<section class="faq">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">FAQ</span>
-      <h2 class="section-h2">Questions we hear most</h2>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Which sources and targets do you support?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Enterprise sources such as SAP, Oracle, SQL Server, DB2, Postgres, data lakes and files, captured log based or trigger based. Targets are yours to choose: BigQuery, Postgres, MySQL, Oracle, Splunk, Elasticsearch and other lakes, databases and warehouses, refined across Bronze, Silver and Gold. Any source to any target.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Does it disrupt our source systems?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">No. It reads from the change stream rather than scraping whole tables, and never rewrites your applications. We do one clean bulk load of history, then a continuous live sync on top, while your systems keep running throughout.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Where does our data live, and who holds the keys?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Wherever you decide: EU regions, on premise, or your own cloud. You keep your infrastructure and your encryption keys; we operate the pipeline while you keep control. Every hop is logged for full, auditable lineage.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          How do AI agents consume the data?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Through an MCP server, your agents query the governed Gold tier data directly. They run in the US, the EU or on premise, and every answer is traceable to real, prepared, auditable records.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Is it reliable at scale?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Every batch is tracked in a transaction and retried through outages, so delivery resumes where it stopped with nothing dropped. Peak sustained throughput on our reference deployment is 22,000 rows/second, and it scales from 2 to thousands of nodes.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Can it sync in both directions without data clashing?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Yes. The pipeline runs bidirectional and multi primary, so several systems can write at once. Conflicts are detected on the primary key, changed data, or a timestamp or version column, then resolved with a deterministic strategy such as newer wins, or flagged for manual review, and you set the rule per table.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          How do we start, with a migration or continuous sync?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Either. We scope, build and operate the pipeline end to end: a single migration off a legacy system, a continuous sync between platforms, or a permanent integration layer. Tell us the two systems and we stand up a working pipeline on your own data in weeks, not quarters.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Is the sync real time or batch?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Near real time. Change data capture reads each committed change from the log or from triggers as it happens, not on a nightly schedule. Every change is tracked in a transaction and delivered in order, so your target stays current while your source systems keep running.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── CTA + FORM ── -->
 <section class="cta-section" id="contact">
   <div class="container">
     <div class="cta-inner">
-      <h2>Let's move your data</h2>
-      <p>Tell us the two systems. We'll stand up a working pipeline on your own data in weeks, not quarters, as a scoped pilot, a framework contract or a managed service.</p>
-      <div class="contact-form-wrap">
-        <!-- Click-to-load facade: the form (and its reCAPTCHA/Pipedrive payload in /form.html) only loads when the visitor opens it, keeping all third-party JS off the initial page. -->
-        <div class="form-facade" id="form-facade">
-          <p>Book a 30-minute scoping call. Tell us the two systems and we'll take it from there.</p>
-          <button type="button" class="btn-primary" id="load-form-btn">Open the booking form</button>
-        </div>
-        <iframe id="pd-iframe" data-src="/form.html" title="Book a scoping call form" style="width:100%;min-height:600px;border:0;display:none;"></iframe>
-        <p style="margin-top:18px;font-size:14px;color:var(--text-sec);">Prefer email? Write to <span id="emailLink" style="color:var(--red);cursor:pointer;font-weight:600;"></span></p>
-      </div>
+      <h2>30 minutes with Alexandru Dan</h2>
+      <p>Tell me which systems you want to connect and the first question you want AI to answer. We’ll use the call to work out what a pilot could test.</p>
+      <a class="deck-email" href="mailto:alex@tvl.tech">alex@tvl.tech</a>
     </div>
   </div>
 </section>
@@ -745,7 +405,7 @@
       <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-end;">
         <div style="display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end;">
           <a href="https://tvl.tech" target="_blank" rel="noopener">TVL Tech</a>
-          <a href="#challenge">Challenge</a>
+          <a href="#board">CEO and Board</a>
           <a href="#how">How it works</a>
           <a href="#reliability">Reliability</a>
           <a href="#contact">Contact</a>
@@ -755,12 +415,12 @@
           <a href="https://www.tvl.tech/terms-and-conditions" target="_blank" rel="noopener">Terms</a>
           <a href="https://www.tvl.tech/terms-and-conditions#Confidentialitate" target="_blank" rel="noopener">Privacy</a>
         </div>
-        <p>© <span id="year"></span> TVL Tech · Luxembourg · Romania · United States · <span id="emailLink2" style="color:#888;cursor:pointer;"></span></p>
+        <p>© <span id="year"></span> TVL Tech · Luxembourg · Romania · United States · <a href="mailto:alex@tvl.tech">alex@tvl.tech</a></p>
       </div>
     </div>
   </div>
 </footer>
 
-<script src="index.js"></script>
+<script src="index.js?v=connector-20261205"></script>
 </body>
 </html>

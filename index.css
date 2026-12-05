@@ -1977,7 +1977,6 @@
     .sov-table thead th.col-tvl{ color:var(--red-ink); }
     .cap-yes{ color:var(--red-ink); }
     .cap-no{ color:#5c5c5c; }
-    #emailLink, #emailLink2{ color:var(--red-ink) !important; }
     footer .nav-logo-text{ color:var(--red-ink); }
     nav.scrolled .nav-logo-text{ color:var(--red-ink); }
     .tier-bronze .tier-badge{ color:#8a531c; }
@@ -1989,10 +1988,6 @@
     .testimonial-kicker{ color:#ffffff; }
     .testimonial-inner blockquote{ color:#ffffff; }
     .testimonial-inner cite{ color:#ffe1d9; }
-
-    /* ── Booking-form facade (click-to-load keeps third-party JS off load) ── */
-    .form-facade{ text-align:center; padding:24px 10px 14px; }
-    .form-facade p{ color:var(--text-sec); font-size:15px; line-height:1.6; max-width:46ch; margin:0 auto 20px; }
 
     /* ── WORKS-WITH integrations grid ── */
     .logo-grid{
@@ -2009,3 +2004,33 @@
     }
     .logo-chip::before{ content:''; width:7px; height:7px; border-radius:50%; background:var(--red); opacity:.75; }
     .logo-chip:hover{ transform:translateY(-2px); border-color:#e3dcd4; box-shadow:0 10px 24px rgba(17,12,11,0.08); }
+
+/* TVL Data Connector landing page */
+.deck-flow { max-width:1100px; margin:40px auto 18px; padding:0; list-style:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.deck-flow li { min-width:0; border:1px solid rgba(255,255,255,.45); border-radius:14px; padding:20px; background:rgba(60,12,8,.27); color:#fff; }
+.deck-flow li:nth-child(2) { background:#fff; color:#4c1b15; }
+.deck-flow strong,.deck-flow span { display:block; }
+.deck-flow span { margin-top:6px; font-size:14px; line-height:1.55; }
+.hero p.deck-flow-note { margin:16px auto 0; font-size:15px; }
+.deck-section { padding:clamp(54px,8vw,112px) 0; }
+.deck-section:nth-of-type(even) { background:#f7f5f2; }
+.deck-section,.deck-anchor,.cta-section { scroll-margin-top:100px; }
+.deck-intro { max-width:750px; color:var(--text-sec); margin:14px 0 25px; line-height:1.65; }
+.deck-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.deck-card { min-width:0; padding:24px; background:#fff; border:1px solid #e6dfda; border-radius:14px; }
+.deck-card h3 { margin:0 0 8px; font-family:var(--font-heading,inherit); font-size:20px; line-height:1.22; }
+.deck-card p,.deck-faq p { color:var(--text-sec); line-height:1.6; margin:0; }
+.deck-questions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 40px; padding-left:1.4em; max-width:1000px; line-height:1.5; }
+.deck-questions li { padding:4px 5px; }
+.deck-questions li::marker { color:var(--red-ink); font-weight:700; }
+.deck-note { margin-top:22px; }
+.deck-faq { max-width:800px; margin-top:24px; }
+.deck-faq details { border-bottom:1px solid #ded6d0; padding:14px 0; }
+.deck-faq summary { cursor:pointer; font-weight:700; }
+.deck-faq p { padding:10px 0 0; }
+.cta-inner > p { max-width:650px; margin:0 auto 24px; }
+.deck-email { display:inline-block; padding:13px 22px; border-radius:9px; color:var(--red-ink); background:#fff; font-weight:700; text-decoration:none; }
+.deck-email:hover { text-decoration:underline; }
+.deck-email:focus-visible { outline:3px solid #fff; outline-offset:4px; }
+@media(max-width:850px) { .deck-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { .deck-flow,.deck-grid,.deck-questions { grid-template-columns:1fr; } }

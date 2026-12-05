@@ -8,25 +8,24 @@
   <meta name="theme-color" content="#ff4a3d">
   <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="/images/architecture-static.webp" fetchpriority="high">
-  <title>TVL Data Transfer | Stratul de date suveran pentru AI</title>
-  <meta name="description" content="Change data capture aproape în timp real din SAP, Oracle și SQL Server în data lake-ul, baza de date sau warehouse-ul tău, servite agenților AI prin MCP. Datele tale, cheile tale, regiunea ta.">
-  <meta property="og:title" content="TVL Data Transfer: Stratul de date suveran pentru AI">
-  <meta property="og:description" content="Din orice sursă către orice agent AI, guvernate și pregătite. CDC în lake-ul, baza de date sau warehouse-ul tău, rafinate și auditabile, interogate printr-un server MCP. Aliniat la EU AI Act și GDPR.">
+  <title>TVL Data Connector | Acces controlat pentru AI la datele companiei</title>
+  <meta name="description" content="Conectează ERP, CRM, baze de date și documente. Oferă TVL Data Chatbot și asistenților AI aprobați acces controlat la datele companiei.">
+  <meta property="og:title" content="TVL Data Connector | Acces controlat pentru AI la datele companiei">
+  <meta property="og:description" content="Conectează ERP, CRM, baze de date și documente. Oferă TVL Data Chatbot și asistenților AI aprobați acces controlat la datele companiei.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://data.tvl.tech/ro/">
   <meta property="og:image" content="https://data.tvl.tech/images/architecture-static.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="Arhitectura TVL Data Transfer: surse enterprise prin motor către target-ul tău, servite agenților AI printr-un server MCP.">
+  <meta property="og:image:alt" content="De la sistemele companiei la asistenții AI aprobați">
   <meta property="og:locale" content="ro_RO">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:site_name" content="TVL Data Transfer">
+  <meta property="og:site_name" content="TVL Data Connector">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TVL Data Transfer: Stratul de date suveran pentru AI">
-  <meta name="twitter:description" content="Din orice sursă către orice agent AI, guvernate și pregătite. CDC în lake-ul, baza de date sau warehouse-ul tău, rafinate și auditabile, interogate printr-un server MCP.">
+  <meta name="twitter:title" content="TVL Data Connector | Acces controlat pentru AI la datele companiei">
+  <meta name="twitter:description" content="Conectează ERP, CRM, baze de date și documente. Oferă TVL Data Chatbot și asistenților AI aprobați acces controlat la datele companiei.">
   <meta name="twitter:image" content="https://data.tvl.tech/images/architecture-static.png">
 
   <!-- Canonical + alternates -->
@@ -41,75 +40,107 @@
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "TVL Data Transfer",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Cloud, on premise, hibrid",
-    "description": "Stratul de date suveran pentru AI. Change data capture din surse enterprise în data lake-ul, baza de date sau warehouse-ul tău, rafinate în Bronze, Silver și Gold și interogate de agenți AI printr-un server MCP. Aliniat la EU AI Act și GDPR.",
-    "provider": {
-      "@type": "Organization",
-      "name": "TVL Tech",
-      "url": "https://tvl.tech/",
-      "logo": "https://data.tvl.tech/favicon.svg",
-      "areaServed": ["LU", "RO", "US", "EU"]
-    },
-    "offers": {
-      "@type": "Offer",
-      "availability": "https://schema.org/InStock"
-    }
-  }
-  </script>
-
-  <!-- Date structurate FAQ (rich results + motoare AI) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "ro",
-    "mainEntity": [
-      { "@type": "Question", "name": "Ce surse și target-uri suportați?", "acceptedAnswer": { "@type": "Answer", "text": "Surse enterprise precum SAP, Oracle, SQL Server, DB2, Postgres, data lakes și fișiere, capturate log based sau trigger based. Target-urile le alegi tu: BigQuery, Postgres, MySQL, Oracle, Splunk, Elasticsearch și alte lake-uri, baze de date și warehouse-uri, rafinate în Bronze, Silver și Gold. Din orice sursă către orice target." } },
-      { "@type": "Question", "name": "Ne perturbă sistemele sursă?", "acceptedAnswer": { "@type": "Answer", "text": "Nu. Citește din change stream în loc să scaneze tabele întregi și nu îți rescrie aplicațiile. Facem o încărcare curată a istoricului, apoi o sincronizare live continuă peste el, cât timp sistemele tale rulează în continuare." } },
-      { "@type": "Question", "name": "Unde stau datele și cine deține cheile?", "acceptedAnswer": { "@type": "Answer", "text": "Unde decizi tu: regiuni UE, on premise sau cloud-ul tău. Îți păstrezi infrastructura și cheile de criptare; noi operăm pipeline-ul, tu păstrezi controlul. Fiecare pas este logat pentru lineage complet și auditabil." } },
-      { "@type": "Question", "name": "Cum consumă agenții AI datele?", "acceptedAnswer": { "@type": "Answer", "text": "Printr-un server MCP, agenții tăi interoghează direct datele guvernate din stratul Gold. Rulează în SUA, în UE sau on premise, iar fiecare răspuns este trasabil la înregistrări reale, pregătite și auditabile." } },
-      { "@type": "Question", "name": "Este fiabil la scală?", "acceptedAnswer": { "@type": "Answer", "text": "Fiecare batch este urmărit într-o tranzacție și reîncercat prin întreruperi, așa că livrarea reia de unde s-a oprit, fără nimic pierdut. Throughput-ul maxim susținut pe deployment-ul de referință este de 22.000 rânduri pe secundă și scalează de la 2 la mii de noduri." } },
-      { "@type": "Question", "name": "Se poate sincroniza în ambele direcții fără ca datele să se ciocnească?", "acceptedAnswer": { "@type": "Answer", "text": "Da. Pipeline-ul rulează bidirecțional și multi primary, așa că mai multe sisteme pot scrie simultan. Conflictele sunt detectate pe cheia primară, pe datele modificate sau pe o coloană de timestamp ori versiune, apoi rezolvate cu o strategie deterministă precum newer wins, ori marcate pentru revizuire manuală, iar tu stabilești regula per tabel." } },
-      { "@type": "Question", "name": "Cum începem, cu o migrare sau sincronizare continuă?", "acceptedAnswer": { "@type": "Answer", "text": "Oricare. Delimităm, construim și operăm pipeline-ul cap la cap: o migrare unică de pe un sistem legacy, o sincronizare continuă între platforme sau un strat de integrare permanent. Spune-ne cele două sisteme și ridicăm un pipeline funcțional pe datele tale în săptămâni, nu trimestre." } },
-      { "@type": "Question", "name": "Sincronizarea este în timp real sau batch?", "acceptedAnswer": { "@type": "Answer", "text": "Aproape în timp real. Change data capture citește fiecare schimbare confirmată din log sau din triggere pe măsură ce se produce, nu pe un program nocturn. Fiecare schimbare este urmărită într-o tranzacție și livrată în ordine, așa că target-ul tău rămâne actual cât timp sistemele sursă rulează în continuare." } }
-    ]
-  }
-  </script>
-
-  <!-- Organization (entity grounding for search + AI answer engines) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TVL Data Connector",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Cloud, on premise, hibrid",
+  "description": "Conectează ERP, CRM, baze de date și documente. Oferă TVL Data Chatbot și asistenților AI aprobați acces controlat la datele companiei.",
+  "provider": {
     "@type": "Organization",
     "name": "TVL Tech",
     "url": "https://tvl.tech/",
     "logo": "https://data.tvl.tech/favicon.svg",
-    "description": "TVL Tech construiește stratul de date suveran pentru AI: mută datele enterprise din orice sursă către orice target și le servește agenților AI, guvernate și pregătite, în UE sau on premise.",
-    "areaServed": ["Luxembourg", "Romania", "United States", "European Union"],
-    "sameAs": ["https://tvltech.lu", "https://academy.tvl.tech"],
-    "knowsAbout": ["change data capture", "data sovereignty", "EU AI Act", "Model Context Protocol", "data lakes", "BigQuery", "AI agents"]
+    "areaServed": [
+      "LU",
+      "RO",
+      "US",
+      "EU"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock"
   }
+}
   </script>
 
-  <!-- VideoObject pentru animația arhitecturii (video search + grounding AI) -->
+  <!-- Date structurate FAQ (rich results + motoare AI) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    "name": "Cum mută TVL Data Transfer datele enterprise către agenți AI",
-    "description": "Prezentare animată a arhitecturii: surse enterprise (SAP, Oracle, SQL Server, DB2, API-uri, fișiere) trec prin motorul TVL Data Transfer către target-ul tău (BigQuery, Postgres, MySQL, MongoDB și altele), apoi un server MCP servește datele guvernate către agenți AI.",
-    "thumbnailUrl": "https://data.tvl.tech/images/architecture-static.png",
-    "contentUrl": "https://data.tvl.tech/images/architecture.mp4",
-    "uploadDate": "2026-08-07",
-    "inLanguage": "ro"
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ro",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Care este diferența dintre TVL Data Connector și TVL Data Chatbot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conectorul leagă sistemele și controlează accesul. Chatbotul răspunde folosind datele pe care utilizatorul are dreptul să le vadă."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Unde putem rula soluția?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cum verificăm un răspuns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verificăm înregistrările sursă și regulile de asociere. În pilot, comparăm răspunsurile cu rapoartele de referință agreate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cum începem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alegem o întrebare de business și sursele necesare. Agreăm scopul, criteriile de acceptare, bugetul și calendarul înainte de implementare."
+      }
+    }
+  ]
+}
   </script>
-  <link rel="stylesheet" href="../index.css">
+
+  <!-- Organization (entity grounding for search + AI answer engines) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "TVL Tech",
+  "url": "https://tvl.tech/",
+  "logo": "https://data.tvl.tech/favicon.svg",
+  "description": "Echipa din spatele TVL Data Connector. Inginerie software, implementare AI și formare, în București și Luxemburg.",
+  "areaServed": [
+    "Luxembourg",
+    "Romania",
+    "United States",
+    "European Union"
+  ],
+  "sameAs": [
+    "https://tvltech.lu",
+    "https://academy.tvl.tech"
+  ],
+  "knowsAbout": [
+    "change data capture",
+    "data sovereignty",
+    "EU AI Act",
+    "Model Context Protocol",
+    "data lakes",
+    "BigQuery",
+    "AI agents"
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="../index.css?v=connector-20261205">
 </head>
 <body>
 
@@ -135,7 +166,7 @@
   </button>
   <div class="nav-links" id="nav-links">
     <a href="https://tvl.tech" target="_blank" rel="noopener">TVL Tech</a>
-    <a href="#challenge">Provocarea</a>
+    <a href="#board">CEO și Consiliu</a>
     <a href="#how">Cum funcționează</a>
     <a href="#sources">Surse</a>
     <a href="#reliability">Fiabilitate</a>
@@ -143,7 +174,7 @@
       <a href="/" hreflang="en" aria-label="Switch to English">EN</a>
       <a href="/ro/" class="active" hreflang="ro" aria-current="true">RO</a>
     </span>
-    <a href="#contact" class="btn-nav">Programează o discuție</a>
+    <a href="#contact" class="btn-nav">Programează o discuție de 30 de minute</a>
   </div>
 </nav>
 
@@ -152,119 +183,42 @@
 <!-- ── HERO ── -->
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-pill"><span class="dot"></span>În producție</div>
-    <div class="hero-label">Suveranitatea datelor · AI · TVL Tech</div>
-    <h1>Construim <span>stratul de date suveran</span> pentru AI</h1>
-    <p>Pregătim datele enterprise pentru AI, guvernate și gata de folosit.<br>Le păstrezi suverane când ai nevoie și îți rulezi AI-ul oriunde alegi.</p>
+    <div class="hero-label">TVL Tech</div>
+    <h1>TVL Data <span>Connector</span></h1>
+    <p><strong>Acces controlat pentru AI la datele companiei</strong><br>Conectează ERP, CRM, baze de date și documente. Asistenții AI folosesc doar datele pe care fiecare utilizator are dreptul să le vadă.</p>
     <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Programează o discuție</a>
+      <a href="#contact" class="btn-primary">Programează o discuție de 30 de minute</a>
       <a href="#how" class="btn-ghost">Vezi cum funcționează</a>
     </div>
-    <figure class="hero-architecture">
-      <video class="motion" autoplay muted loop playsinline width="1280" height="720" poster="../images/architecture-static.webp" aria-label="Arhitectura TVL Data Transfer: sisteme sursă (SAP, Oracle, SQL Server, IBM DB2, API-uri, documente) trec prin motorul TVL Data Transfer către baze de date țintă (PostgreSQL, MySQL, MongoDB, BigQuery); un server MCP servește apoi datele către agenți AI.">
-        <source src="../images/architecture.webm" type="video/webm">
-        <source src="../images/architecture.mp4" type="video/mp4">
-      </video>
-      <img class="static" src="../images/architecture-static.webp" width="1280" height="720" alt="Arhitectura TVL Data Transfer: sisteme sursă (SAP, Oracle, SQL Server, IBM DB2, API-uri, documente) trec prin motorul TVL Data Transfer către baze de date țintă (PostgreSQL, MySQL, MongoDB, BigQuery); un server MCP servește apoi datele către agenți AI.">
-    </figure>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="num">Orice către orice</div>
-        <div class="lbl">Din orice sursă către orice agent AI, printr-un singur strat</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">22.000</div>
-        <div class="lbl">Rânduri / secundă susținute pe deployment-ul de referință</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">UE · on premise</div>
-        <div class="lbl">Tu alegi unde stau datele și unde rulează AI-ul</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">În producție</div>
-        <div class="lbl">Live astăzi, alimentând agenți AI enterprise</div>
-      </div>
-    </div>
+    <ol class="deck-flow" aria-label="De la sistemele companiei la asistenții AI aprobați">
+      <li><strong>Sistemele tale</strong><span>ERP · CRM · Baze de date · Stocare · Documente</span></li>
+      <li><strong>TVL Data Connector</strong><span>Sincronizare · Pregătirea datelor · Permisiuni</span></li>
+      <li><strong>Asistenți AI aprobați</strong><span>TVL Data Chatbot · Claude · ChatGPT · Gemini · Copilot</span></li>
+    </ol>
+    <p class="deck-flow-note">Conectorul sincronizează și pregătește datele. TVL Data Chatbot și ceilalți asistenți AI aprobați le folosesc pentru a răspunde la întrebări.</p>
   </div>
 </section>
 
-<!-- ── STRIP DE CREDIBILITATE ── -->
-<section class="cred-strip" aria-label="Dovedit cu">
+<div class="deck-anchor" id="challenge"></div>
+<div class="deck-anchor" id="works-with"></div>
+<section class="deck-section" id="sources">
   <div class="container">
-    <span class="cred-label">Dovedit acolo unde contează</span>
-    <span class="cred-item">Comisia Europeană · EBSI</span>
-    <span class="cred-item">DataDiggers</span>
-    <span class="cred-item">NATO DIANA</span>
-  </div>
-</section>
-
-<!-- ── PROVOCAREA ── -->
-<section class="problema" id="challenge">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Provocarea</span>
-      <h2 class="section-h2">AI-ul are nevoie de datele tale. Tu stabilești regulile.</h2>
-      <p>Datele sunt împrăștiate în SAP, Oracle, Postgres, lacuri de date și fișiere. Fiecare sistem este un siloz, brut și inconsistent, așa că agenții tăi nu se pot baza pe ele în siguranță.</p>
-    </div>
-    <div class="pain-grid">
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-        <p>Datele tale sunt peste tot, în zeci de sisteme care nu au fost gândite să comunice între ele.</p>
-      </div>
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 L22 20 H2 Z"/><line x1="12" y1="9" x2="12" y2="14"/><line x1="12" y1="17" x2="12" y2="17"/></svg></div>
-        <p>Ajung brute și inconsistente, așa că agenții construiți pe ele produc răspunsuri în care nu poți avea încredere.</p>
-      </div>
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="4.5"/><path d="M11.2 11.2 L20 20"/><path d="M17.5 17.5 l2 -2"/><path d="M15 20 l2 -2"/></svg></div>
-        <p>Unde stau datele și unde rulează AI-ul rămâne decizia ta, fără lock in impus de vendor.</p>
-      </div>
-      <div class="pain-card fade-in">
-        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 l8 3 v6 c0 5 -4 8 -8 9 c-4 -1 -8 -4 -8 -9 V6 Z"/><path d="M8.5 12 l2.5 2.5 L15.5 10"/></svg></div>
-        <p>EU AI Act și GDPR cer rezidență, auditabilitate și lineage pe care le poți dovedi.</p>
-      </div>
+    <div class="section-tag">INTEGRARE</div>
+    <h2 class="section-h2">Conectează sistemele pe care le folosești deja</h2>
+    <p class="deck-intro">În evaluarea tehnică verificăm versiunile, permisiunile și metodele de conectare.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>ERP</h3><p>SAP, Oracle, Odoo, Dynamics / Navision. Conectare prin API, baze de date sau exporturi.</p></article>
+        <article class="deck-card"><h3>CRM</h3><p>Salesforce, Dynamics 365, HubSpot și Pipedrive. Folosim API-uri sau exporturi, unde sunt disponibile.</p></article>
+        <article class="deck-card"><h3>Baze de date</h3><p>SQL Server, PostgreSQL, MySQL și DB2. Încărcăm datele existente, apoi sincronizăm schimbările.</p></article>
+        <article class="deck-card"><h3>Stocare</h3><p>Google Drive, SharePoint, OneDrive și Dropbox. Sincronizăm folderele și metadatele în limitele permisiunilor.</p></article>
+        <article class="deck-card"><h3>Documente</h3><p>Word, Excel, PDF și PowerPoint. Extragem textul și tabelele din fișierele compatibile.</p></article>
+        <article class="deck-card"><h3>Web și analiză</h3><p>Site-uri, servicii web și Google Analytics. Folosim API-uri sau extragere programată.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── SUVERANITATE ── -->
-<section class="de-ce-acum" id="sovereignty">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Suveranitate, definită</span>
-      <h2 class="section-h2">Suverane atunci când ai nevoie</h2>
-      <p>Suveranitatea este o alegere pe care o arhitecturezi. Construim pentru rezidența datelor în UE sau on premise, sub cheile și jurisdicția ta, aliniate la EU AI Act, GDPR și Gaia-X.</p>
-    </div>
-    <div class="urgenta-grid">
-      <div class="urgenta-card fade-in">
-        <h3>Tu alegi unde stau datele</h3>
-        <p>Regiuni UE, on premise, air gapped sau cloud-ul tău. Arhitectura ta și decizia ta, niciodată forțate în estate-ul unui singur vendor.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Tu deții cheile</h3>
-        <p>Pipeline-ul rulează pe infrastructură pe care o controlezi, în jurisdicția ta, cu cheile de criptare în mâinile tale. Noi îl operăm; datele și cheile rămân ale tale.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Auditabil, cap la cap</h3>
-        <p>Fiecare pas este logat și inspectabil, pentru lineage complet, de la înregistrarea din sursă până la răspunsul dat de un agent.</p>
-      </div>
-    </div>
-    <div class="standards-band fade-in">
-      <span class="standards-chip">EU AI Act</span>
-      <span class="standards-chip">GDPR</span>
-      <span class="standards-chip">Rezidența datelor</span>
-      <span class="standards-chip">Lineage auditabil</span>
-      <span class="standards-chip">Criptat în tranzit</span>
-      <span class="standards-chip">Chei deținute de client</span>
-      <span class="standards-chip">Aliniat Gaia-X</span>
-    </div>
-    <div class="urgenta-cta fade-in">
-      <a class="btn-primary" href="#contact">Discută cu noi cerințele tale de suveranitate</a>
-    </div>
-  </div>
-</section>
-
-<!-- ── CUM FUNCȚIONEAZĂ ── -->
+<div class="deck-anchor" id="capabilities"></div>
+<div class="deck-anchor" id="refinement"></div>
 <section class="cum" id="how">
   <div class="container">
     <div class="section-title-center fade-in">
@@ -295,430 +249,136 @@
   </div>
 </section>
 
-<!-- ── SURSE ── -->
-<section class="sprint-focus" id="sources">
+<section class="deck-section" id="agents">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <h2 class="section-h2">SAP, Oracle și SQL Server în data lake-ul sau warehouse-ul tău</h2>
-      <p>Aduci datele în target-ul pe care îl alegi: un data lake, o bază de date sau un warehouse precum BigQuery, Postgres, MySQL, Oracle, Splunk sau Elasticsearch. Change data capture face o încărcare curată a istoricului, apoi un flux live aproape în timp real, cât timp sistemele sursă rulează în continuare.</p>
-    </div>
-
-    <div class="flow-diagram fade-in">
-      <div class="flow-node">
-        <div class="flow-kicker">Surse</div>
-        <div class="flow-title">Sisteme enterprise</div>
-        <div class="flow-sub">Tabele SAP, change log-uri Oracle, Postgres, fișiere și altele</div>
-      </div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-node is-core">
-        <div class="flow-kicker">Pipeline</div>
-        <div class="flow-title">TVL Data Transfer</div>
-        <div class="flow-sub">Captură log based sau trigger based, transformată din zbor</div>
-      </div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-node">
-        <div class="flow-kicker">Target</div>
-        <div class="flow-title">Lake-ul sau warehouse-ul tău</div>
-        <div class="flow-sub">BigQuery, Postgres, MySQL, Oracle, Splunk, Elasticsearch și altele. Chei și tipuri păstrate</div>
-      </div>
-    </div>
-
-    <div class="sprint-top-grid" style="grid-template-columns:1fr;margin-top:24px;">
-      <div class="sprint-overview-card fade-in">
-        <span class="sprint-mini-label">Ce ajunge în target-ul tău</span>
-        <div class="sprint-overview-notes" style="margin-top:0;padding-top:0;border-top:0;">
-          <div class="sprint-overview-note">
-            <strong>Citește tabele SAP, change log-uri Oracle și altele</strong>
-            <p>Captură log based sau trigger based, cum se potrivește sursei.</p>
-          </div>
-          <div class="sprint-overview-note">
-            <strong>Păstrează cheile, tipurile de date și relațiile</strong>
-            <p>Modelul tău ajunge cu chei, tipuri și relații intacte.</p>
-          </div>
-          <div class="sprint-overview-note">
-            <strong>Bulk load pentru istoric, apoi sincronizare continuă</strong>
-            <p>Un backfill curat, apoi un flux live de modificări peste el.</p>
-          </div>
-          <div class="sprint-overview-note">
-            <strong>Livrează tabele gata de analiză în target-ul tău</strong>
-            <p>Pregătite pentru raportare și pentru agenții tăi AI, chiar acolo unde lucrezi deja.</p>
-          </div>
-        </div>
-      </div>
+    <div class="section-tag">ASISTENT AI LOCAL</div>
+    <h2 class="section-h2">TVL Data Chatbot</h2>
+    <p class="deck-intro">Pune întrebări despre datele din mai multe sisteme. Chatbotul poate rula într-un mediu pe care îl controlezi.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Care dintre oportunitățile închise nu au factură?</h3><p>Exemplu ilustrativ: chatbotul verifică oportunitățile din Salesforce în raport cu facturile din SAP și arată înregistrările pe care se bazează răspunsul.</p></article>
+        <article class="deck-card"><h3>Acces în limitele fiecărui rol</h3><p>Chatbotul folosește doar datele pe care utilizatorul are dreptul să le vadă. Poți verifica sursele și regulile de asociere a oportunităților cu facturile.</p></article>
+        <article class="deck-card"><h3>Conectează asistenții AI pe care îi aprobi</h3><p>Folosește TVL Data Chatbot sau asistenți aprobați, precum Claude, ChatGPT, Gemini și Copilot. Metoda de conectare depinde de asistent și de implementare.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── RAFINAREA DATELOR (MEDALLION) ── -->
-<section class="cum" id="refinement" style="background:#fff;">
+<section class="deck-section" id="board">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Rafinarea datelor</span>
-      <h2 class="section-h2">Arhitectură medallion, de la captura brută la tabele pregătite pentru business</h2>
-      <p>Fiecare strat trăiește în target-ul tău, versionat și auditabil.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card tier-bronze fade-in">
-        <div class="step-num">01</div>
-        <span class="tier-badge">Bronze</span>
-        <h3>Brut, așa cum ajunge</h3>
-        <p>Fiecare înregistrare din sursă capturată exact cum sosește, fără pierderi. Înregistrarea imuabilă a ceea ce s-a întâmplat.</p>
-      </div>
-      <div class="step-card tier-silver fade-in">
-        <div class="step-num">02</div>
-        <span class="tier-badge">Silver</span>
-        <h3>Curățat și conformat</h3>
-        <p>Deduplicat, tipizat și unit într-un model consistent, peste toate sistemele sursă.</p>
-      </div>
-      <div class="step-card tier-gold fade-in">
-        <div class="step-num">03</div>
-        <span class="tier-badge">Gold</span>
-        <h3>Pregătit pentru business</h3>
-        <p>Tabele agregate și modelate care alimentează raportarea și răspunsurile pe care le dau agenții tăi AI.</p>
-      </div>
+    <div class="section-tag">CEO ȘI CONSILIUL DE ADMINISTRAȚIE</div>
+    <h2 class="section-h2">Ce întrebări poți pune despre datele companiei?</h2>
+    <p class="deck-intro">Exemple pentru CEO și consiliul de administrație. Răspunsurile depind de surse și de permisiuni.</p>
+    <ol class="deck-questions">
+      <li>Ce clienți generează venituri mari, dar profit mic după reduceri și retururi?</li>
+      <li>Care este expunerea financiară la primii zece parteneri, la nivel de grup?</li>
+      <li>Unde am pierdut vânzări din lipsă de stoc, deși alte depozite aveau marfă?</li>
+      <li>Ce linii de produse sau fabrici au avut cea mai mare scădere a marjei operaționale?</li>
+      <li>Ce contracte cu risc ridicat expiră sau se reînnoiesc automat în următoarele două trimestre?</li>
+      <li>Cum au evoluat veniturile și profitul per angajat, pe divizii, față de anul trecut?</li>
+      <li>Ce inițiative aprobate de consiliu depășesc bugetul sau sunt în întârziere?</li>
+      <li>Unde depindem de un singur furnizor, deși există alternative?</li>
+      <li>Ce clienți strategici și-au redus comenzile cu peste 15% față de aceeași perioadă a anului trecut?</li>
+      <li>Cum ar afecta marja pe canal o scumpire cu 10% a unei materii prime?</li>
+    </ol>
+  </div>
+</section>
+
+<section class="deck-section" id="sovereignty">
+  <div class="container">
+    <div class="section-tag">PROTECȚIA DATELOR ȘI GUVERNANȚĂ</div>
+    <h2 class="section-h2">Stabilește regulile înainte să dai acces agenților</h2>
+    <p class="deck-intro">Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Selectează doar datele necesare</h3><p>Definește roluri și reguli pe tabele, coloane și rânduri. Trimite către fiecare destinație doar datele de care are nevoie.</p></article>
+        <article class="deck-card"><h3>Protejează datele sensibile</h3><p>Aplică reguli de mascare sau anonimizare în funcție de tipul de date, înainte de accesul AI. Folosește transferuri criptate și HTTPS conform configurației.</p></article>
+        <article class="deck-card"><h3>Urmărește și verifică rezultatele</h3><p>Folosește jurnalele și trasabilitatea de la sursă la rezultat. Verifică sursele, instruiește utilizatorii și cere validare umană pentru deciziile cu impact.</p></article>
+        <article class="deck-card"><h3>Evaluează scopul utilizării</h3><p>Verifică obligațiile aplicabile înainte de lansare. Evaluează separat recrutarea și evaluarea angajaților.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── CE GESTIONEAZĂ ── -->
-<section class="customizat" id="capabilities">
+<section class="deck-section" id="reliability">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Ce gestionează</span>
-      <h2 class="section-h2">Construit pentru estate-uri complexe, din lumea reală</h2>
-      <p>Control la nivel de tabel: sincronizezi un tabel într-o direcție și altul în ambele, în același pipeline. Alegi coloanele, rândurile și direcția per tabel.</p>
-    </div>
-    <div class="capability-grid fade-in">
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Change data capture (CDC)</strong>: citește change stream-ul la commit, fără să scaneze tabele întregi</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Bidirecțional și multi primary</strong>: sincronizare în ambele sensuri, mai mulți writeri simultan</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Transformă, filtrează și maschează din zbor</strong>: mapează, îmbogățește, divizează sau combină rânduri și coloane</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Lookup-uri SQL și reguli scriptate</strong>: îmbogățește sau remodelează cu logică proprie, per tabel</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Rezolvare deterministă a conflictelor</strong>: newer wins, în funcție de timestamp sau versiune, ori marcat pentru revizuire manuală</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Rutare pe bază de reguli</strong>: după tabel, coloană, rând sau logică proprie</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Livrare tranzacțională, reluabilă</strong>: batch-uri comprimate, aplicate în ordinea commit-ului, cu throttling</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Securizat prin HTTPS</strong>: trece prin firewall, fără porturi de bază de date deschise</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>Near real time sau programat</strong>: push sau pull peste WAN și LAN, ori la un interval</span></div>
-      <div class="capability-item"><span class="cap-check">✓</span><span><strong>On premise, cloud sau hibrid</strong>: scalează de la 2 la mii de noduri</span></div>
+    <div class="section-tag">RECUPERARE</div>
+    <h2 class="section-h2">Reia livrarea după întreruperea conexiunii</h2>
+    <p class="deck-intro">TVL Data Connector urmărește loturile și reia livrarea de la ultimul lot confirmat.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Conectat</h3><p>Schimbările ajung la destinație în ordinea tranzacțiilor.</p></article>
+        <article class="deck-card"><h3>Deconectat</h3><p>Loturile nelivrate rămân în coadă.</p></article>
+        <article class="deck-card"><h3>Reconectat</h3><p>Livrarea se reia. Verificăm datele la destinație.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── COMPATIBIL CU ── -->
-<section class="cum" id="works-with" style="background:#fff;">
+<section class="deck-section" id="process">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Compatibil cu</span>
-      <h2 class="section-h2">Se conectează la sistemele pe care le folosești deja</h2>
-      <p>Citește și scrie în platformele de care depinde business-ul tău, din relational, NoSQL, cloud, fișiere și API-uri.</p>
-    </div>
-    <div class="logo-grid fade-in">
-      <span class="logo-chip">SAP</span>
-      <span class="logo-chip">Oracle</span>
-      <span class="logo-chip">SQL Server</span>
-      <span class="logo-chip">IBM DB2</span>
-      <span class="logo-chip">PostgreSQL</span>
-      <span class="logo-chip">MySQL</span>
-      <span class="logo-chip">MongoDB</span>
-      <span class="logo-chip">BigQuery</span>
-      <span class="logo-chip">Splunk</span>
-      <span class="logo-chip">Elasticsearch</span>
-      <span class="logo-chip">Fișiere</span>
-      <span class="logo-chip">API-uri</span>
+    <div class="section-tag">CE ACOPERĂ PROPUNEREA TVL</div>
+    <h2 class="section-h2">De la prima discuție la extindere</h2>
+    <p class="deck-intro">Un singur proiect acoperă integrarea, pregătirea datelor și accesul controlat pentru AI. Stabilim împreună găzduirea și regulile de acces.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Evaluare inițială</h3><p>Identificăm sursele, întrebările de business și restricțiile de acces.</p></article>
+        <article class="deck-card"><h3>Propunerea de pilot</h3><p>Agreăm livrabilele, bugetul, calendarul și criteriile de acceptare.</p></article>
+        <article class="deck-card"><h3>Implementare și validare</h3><p>Conectăm sursele și verificăm cu echipa ta rezultatele față de rapoartele de referință.</p></article>
+        <article class="deck-card"><h3>Decizia de extindere</h3><p>Prezentăm rezultatele și estimăm efortul pentru următoarele surse.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── FIABILITATE ȘI SCALĂ ── -->
-<section class="de-ce" id="reliability">
+<div class="deck-anchor" id="compare"></div>
+<div class="deck-anchor" id="engage"></div>
+<section class="deck-section" id="pilot">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Fiabilitate &amp; scală</span>
-      <h2 class="section-h2">Fiecare batch urmărit, fiecare rând livrat</h2>
-    </div>
-    <div class="metric-hero fade-in" style="margin-bottom:24px;">
-      <div>
-        <div class="metric-num">22.000</div>
-        <div class="metric-unit">rânduri / secundă</div>
-      </div>
-      <div class="metric-copy">
-        <h3>Throughput maxim susținut</h3>
-        <p>Măsurat pe deployment-ul nostru de referință, rulând continuu sub sarcină de producție.</p>
-      </div>
-    </div>
-    <div class="urgenta-grid" style="grid-template-columns:repeat(2,1fr);">
-      <div class="urgenta-card fade-in">
-        <h3>Durabil implicit</h3>
-        <p>Fiecare batch este urmărit într-o tranzacție și reîncercat prin întreruperi, așa că livrarea reia exact de unde s-a oprit, fără nimic pierdut.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Scalează orizontal</h3>
-        <p>Canale paralele și noduri în cluster mută datele rapid, cu deployment-uri dovedite pe mii de noduri.</p>
-      </div>
+    <div class="section-tag">ACCEPTAREA PILOTULUI</div>
+    <h2 class="section-h2">Criterii de acceptare pentru pilot</h2>
+    <p class="deck-intro">Alegem împreună sursele, întrebările și țintele măsurabile înainte de test.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Corectitudine</h3><p>Răspunsul corespunde raportului de referință.</p></article>
+        <article class="deck-card"><h3>Actualitatea datelor</h3><p>Întârzierea între sursă și destinație rămâne în limita convenită.</p></article>
+        <article class="deck-card"><h3>Controlul accesului</h3><p>Utilizatorii fără permisiune nu pot vedea datele restricționate.</p></article>
+        <article class="deck-card"><h3>Recuperare</h3><p>Schimbările ajung la destinație după o întrerupere simulată a conexiunii.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── AGENȚI AI ── -->
-<section class="avantaje" id="agents">
+<section class="deck-section" id="pricing">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Agenți AI la lucru</span>
-      <h2 class="section-h2">Agenți care răspund din date în care ai încredere</h2>
-      <p>Printr-un server MCP, agenții tăi interoghează stratul Gold guvernat: date curate, pregătite pentru business, pe care agenții se pot baza, așa că răspunsurile rămân de încredere și trasabile. Îi rulezi în SUA, în UE sau on premise.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card fade-in">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8M8 8h5M8 16h6"/></svg>
-        </div>
-        <h3>Răspund peste toate sistemele</h3>
-        <p>Agenții răspund pe înregistrări reale și actuale, unificate din fiecare sursă.</p>
-      </div>
-      <div class="feature-card fade-in">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-        </div>
-        <h3>Redactează oferte, atribuie coduri SAP</h3>
-        <p>Redactează oferte și atribuie coduri SAP direct din datele pregătite, muncă ce cerea cândva un specialist.</p>
-      </div>
-      <div class="feature-card fade-in">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="rgb(255,73,49)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Fiecare răspuns este trasabil</h3>
-        <p>Răspunsuri guvernate care se trasează înapoi la date reale, pregătite și auditabile, oriunde rulează AI-ul tău.</p>
-      </div>
+    <div class="section-tag">COSTURI</div>
+    <h2 class="section-h2">Cum calculăm costul propunerii</h2>
+    <p class="deck-intro">Infrastructura, modelele AI și licențele terțe sunt prezentate separat.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Implementare</h3><p>Evaluarea surselor, configurarea conectorului, pregătirea datelor, accesul AI și testele de acceptare.</p></article>
+        <article class="deck-card"><h3>Licență</h3><p>Propunerea precizează sursele și conectorii incluși, limitele de volum și frecvența sincronizării.</p></article>
+        <article class="deck-card"><h3>Mentenanță</h3><p>Monitorizare, suport și actualizări. Contractul stabilește programul de suport și timpii de răspuns.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ── CUM NE COMPARĂM ── -->
-<section class="cum" id="compare" style="background:var(--light-bg);">
+<section class="deck-section" id="track-record">
   <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Cum ne comparăm</span>
-      <h2 class="section-h2">Aceeași sarcină, făcută în trei feluri</h2>
+    <div class="section-tag">ECHIPA</div>
+    <h2 class="section-h2">TVL Tech</h2>
+    <p class="deck-intro">Echipa din spatele TVL Data Connector. Inginerie software, implementare AI și formare, în București și Luxemburg.</p>
+    <div class="deck-grid">
+        <article class="deck-card"><h3>Integrăm</h3><p>Conectăm ERP, CRM, baze de date și platforme de documente.</p></article>
+        <article class="deck-card"><h3>Construim</h3><p>Dezvoltăm aplicații și agenți AI care folosesc datele aprobate ale companiei.</p></article>
+        <article class="deck-card"><h3>Instruim</h3><p>TVL Academy pregătește echipele pentru folosirea asistenților AI și automatizarea proceselor.</p></article>
     </div>
-    <div class="compare-grid">
-      <div class="compare-card fade-in">
-        <h3>Stack in house sau open source</h3>
-        <p>Control total, dar lent de construit și fragil de operat. Asamblezi singur cititoarele de log, message bus-ul și conectorii de destinație, iar sincronizarea bidirecțională, rezolvarea conflictelor și lineage-ul rămân toate în sarcina ta.</p>
-      </div>
-      <div class="compare-card fade-in">
-        <h3>Serviciu într-un singur cloud</h3>
-        <p>Rapid de lansat, apoi greu de părăsit: te leagă de un singur cloud și un singur estate. De obicei unidirecțional, sărac la transformări și deseori orb la surse SAP, Oracle și mainframe. Datele și cheile tale stau în control plane-ul vendorului.</p>
-      </div>
-      <div class="compare-card is-winner fade-in">
-        <span class="compare-badge">TVL Data Transfer</span>
-        <h3>Din orice sursă către orice target</h3>
-        <p>Inclusiv SAP, Oracle și DB2, bidirecțional, găzduit în UE sau on premise, cu cheile tale. Un singur strat aduce datele, le rafinează în Bronze, Silver și Gold și le servește agenților tăi AI, cu lineage auditabil cap la cap.</p>
-      </div>
-    </div>
-
-    <div class="sov-table-wrap fade-in">
-      <table class="sov-table">
-        <caption class="vh">Cum se compară TVL Data Transfer cu un stack in house sau open source și cu un serviciu într-un singur cloud, capabilitate cu capabilitate.</caption>
-        <thead>
-          <tr>
-            <th scope="col">Capabilitate</th>
-            <th scope="col">Stack in house / OSS</th>
-            <th scope="col">Serviciu într-un singur cloud</th>
-            <th scope="col" class="col-tvl">TVL Data Transfer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Găzduire în UE, on premise sau air gapped</th><td><span class="cap-part">Parțial</span></td><td><span class="cap-no">Nu</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Chei deținute de client, în jurisdicția ta</th><td><span class="cap-part">Parțial</span></td><td><span class="cap-no">Nu</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Surse SAP · Oracle · DB2</th><td><span class="cap-part">Parțial</span></td><td><span class="cap-part">Parțial</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Sincronizare bidirecțională și multi primary</th><td><span class="cap-no">DIY</span></td><td><span class="cap-no">Nu</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Transformare, mascare și rutare din zbor</th><td><span class="cap-part">Parțial</span></td><td><span class="cap-part">Parțial</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Rafinare Bronze, Silver și Gold</th><td><span class="cap-part">Parțial</span></td><td><span class="cap-part">Parțial</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Gold guvernat servit agenților AI (MCP)</th><td><span class="cap-no">Nu</span></td><td><span class="cap-part">Emergent</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-          <tr><th scope="row">Lineage auditabil, cap la cap</th><td><span class="cap-part">Parțial</span></td><td><span class="cap-part">Parțial</span></td><td class="col-tvl"><span class="cap-yes">Da</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+    <p class="deck-intro deck-note">Proiecte și colaborări: Romstal (asociere asistată de AI cu coduri SAP), Network One Distribution, Brainactive AI (proiectarea automată a chestionarelor) și New Silk Road Network (actualizare de platformă și migrare de date). Inițiative asociate: Ocean Enterprise și MediMint.</p>
   </div>
 </section>
 
-<!-- ── TRACK RECORD ── -->
-<section class="trainer" id="track-record">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Track record</span>
-      <h2 class="section-h2" style="text-align:center;">Dovedit pentru Comisia Europeană</h2>
-    </div>
-    <div class="record-band fade-in">
-      <div class="record-stat">
-        <div class="num">100+</div>
-        <div class="lbl">Proiecte livrate</div>
-      </div>
-      <div class="record-stat">
-        <div class="num">6</div>
-        <div class="lbl">Industrii</div>
-      </div>
-      <div class="record-stat">
-        <div class="num">3</div>
-        <div class="lbl">Țări · LU, RO, US</div>
-      </div>
-      <div class="record-stat">
-        <div class="num">30</div>
-        <div class="lbl">Persoane în echipă, pe AI, blockchain și date</div>
-      </div>
-    </div>
-    <div class="urgenta-grid">
-      <div class="urgenta-card fade-in">
-        <h3>EBSI, pentru Comisia Europeană</h3>
-        <p>CTO-ul nostru a proiectat și auditat smart contract-urile din spatele European Blockchain Services Infrastructure (EBSI) al UE.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Scală enterprise</h3>
-        <p>CEO-ul nostru a scalat eMAG Marketplace la 1 miliard $ ARR și face parte din AI Group of Practice al Comisiei Europene.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>De încredere &amp; recunoscuți</h3>
-        <p>De încredere pentru DataDiggers. Mentor și jurat NATO DIANA. O echipă senior, internațională, în Luxemburg, România și SUA.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="deck-section" id="faq"><div class="container"><h2 class="section-h2">Întrebări frecvente</h2><div class="deck-faq">
+      <details><summary>Care este diferența dintre TVL Data Connector și TVL Data Chatbot?</summary><p>Conectorul leagă sistemele și controlează accesul. Chatbotul răspunde folosind datele pe care utilizatorul are dreptul să le vadă.</p></details>
+      <details><summary>Unde putem rula soluția?</summary><p>Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare.</p></details>
+      <details><summary>Cum verificăm un răspuns?</summary><p>Verificăm înregistrările sursă și regulile de asociere. În pilot, comparăm răspunsurile cu rapoartele de referință agreate.</p></details>
+      <details><summary>Cum începem?</summary><p>Alegem o întrebare de business și sursele necesare. Agreăm scopul, criteriile de acceptare, bugetul și calendarul înainte de implementare.</p></details>
+    </div></div></section>
 
-<!-- ── CUM LIVRĂM (proces) ── -->
-<section class="cum" id="process" style="background:var(--light-bg);">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Cum livrăm</span>
-      <h2 class="section-h2">De la două sisteme la un pipeline live, în săptămâni</h2>
-      <p>Delimităm, construim și operăm pipeline-ul cap la cap, pe datele tale.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card fade-in">
-        <div class="step-num">01</div>
-        <h3>Delimităm</h3>
-        <p>Mapăm cele două sisteme, tabelele care contează și forma de care are nevoie fiecare target. Primești un plan clar înainte să construim ceva.</p>
-      </div>
-      <div class="step-card fade-in">
-        <div class="step-num">02</div>
-        <h3>Construim</h3>
-        <p>Ridicăm pipeline-ul pe datele tale: captură, rutare și rafinare, cu o încărcare curată a istoricului și un flux live peste el.</p>
-      </div>
-      <div class="step-card fade-in">
-        <div class="step-num">03</div>
-        <h3>Operăm</h3>
-        <p>Îl rulăm cap la cap, cu monitorizare, retry automat și lineage auditabil, ca să livreze constant pe măsură ce estate-ul tău se schimbă.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── CUM COLABORĂM ── -->
-<section class="de-ce" id="engage">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Colaborare</span>
-      <h2 class="section-h2">O migrare, sau o coloană vertebrală de date live</h2>
-      <p>Începe mic și crește, sau ne dai tot. Trei feluri de a lucra împreună.</p>
-    </div>
-    <div class="urgenta-grid">
-      <div class="urgenta-card fade-in">
-        <h3>Pilot delimitat</h3>
-        <p>O dovadă cu scop fix, pe datele tale, ca să vezi cum funcționează înainte să te angajezi la mai mult.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Contract-cadru</h3>
-        <p>Un cadru agreat pentru a extinde pipeline-ul peste sisteme și echipe, pe măsură ce crești.</p>
-      </div>
-      <div class="urgenta-card fade-in">
-        <h3>Serviciu administrat</h3>
-        <p>Operăm pipeline-ul pentru tine, cap la cap, ca serviciu administrat continuu.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── FAQ ── -->
-<section class="faq">
-  <div class="container">
-    <div class="section-title-center fade-in">
-      <span class="red-label">Întrebări frecvente</span>
-      <h2 class="section-h2">Întrebările pe care le primim cel mai des</h2>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Ce surse și target-uri suportați?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Surse enterprise precum SAP, Oracle, SQL Server, DB2, Postgres, data lakes și fișiere, capturate log based sau trigger based. Target-urile le alegi tu: BigQuery, Postgres, MySQL, Oracle, Splunk, Elasticsearch și alte lake-uri, baze de date și warehouse-uri, rafinate în Bronze, Silver și Gold. Din orice sursă către orice target.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Ne perturbă sistemele sursă?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Nu. Citește din change stream în loc să scaneze tabele întregi și nu îți rescrie aplicațiile. Facem o încărcare curată a istoricului, apoi o sincronizare live continuă peste el, cât timp sistemele tale rulează în continuare.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Unde stau datele și cine deține cheile?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Unde decizi tu: regiuni UE, on premise sau cloud-ul tău. Îți păstrezi infrastructura și cheile de criptare; noi operăm pipeline-ul, tu păstrezi controlul. Fiecare pas este logat pentru lineage complet și auditabil.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Cum consumă agenții AI datele?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Printr-un server MCP, agenții tăi interoghează direct datele guvernate din stratul Gold. Rulează în SUA, în UE sau on premise, iar fiecare răspuns este trasabil la înregistrări reale, pregătite și auditabile.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Este fiabil la scală?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Fiecare batch este urmărit într-o tranzacție și reîncercat prin întreruperi, așa că livrarea reia de unde s-a oprit, fără nimic pierdut. Throughput-ul maxim susținut pe deployment-ul de referință este de 22.000 rânduri/secundă și scalează de la 2 la mii de noduri.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Se poate sincroniza în ambele direcții fără ca datele să se ciocnească?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Da. Pipeline-ul rulează bidirecțional și multi primary, așa că mai multe sisteme pot scrie simultan. Conflictele sunt detectate pe cheia primară, pe datele modificate sau pe o coloană de timestamp ori versiune, apoi rezolvate cu o strategie deterministă precum newer wins, ori marcate pentru revizuire manuală, iar tu stabilești regula per tabel.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Cum începem, cu o migrare sau sincronizare continuă?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Oricare. Delimităm, construim și operăm pipeline-ul cap la cap: o migrare unică de pe un sistem legacy, o sincronizare continuă între platforme sau un strat de integrare permanent. Spune-ne cele două sisteme și ridicăm un pipeline funcțional pe datele tale în săptămâni, nu trimestre.</div>
-      </div>
-      <div class="faq-item fade-in">
-        <button class="faq-question" type="button">
-          Sincronizarea este în timp real sau batch?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">Aproape în timp real. Change data capture citește fiecare schimbare confirmată din log sau din triggere pe măsură ce se produce, nu pe un program nocturn. Fiecare schimbare este urmărită într-o tranzacție și livrată în ordine, așa că target-ul tău rămâne actual cât timp sistemele sursă rulează în continuare.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── CTA + FORMULAR ── -->
 <section class="cta-section" id="contact">
   <div class="container">
     <div class="cta-inner">
-      <h2>Hai să-ți mutăm datele</h2>
-      <p>Spune-ne cele două sisteme. Ridicăm un pipeline funcțional pe datele tale în săptămâni, nu trimestre, ca pilot delimitat, contract-cadru sau serviciu administrat.</p>
-      <div class="contact-form-wrap">
-        <!-- Facade click-to-load: formularul (și payload-ul reCAPTCHA/Pipedrive din /form.html) se încarcă doar când vizitatorul îl deschide, ținând tot JS-ul terț în afara paginii inițiale. -->
-        <div class="form-facade" id="form-facade">
-          <p>Programează o discuție de 30 de minute. Spune-ne cele două sisteme și ne ocupăm noi de rest.</p>
-          <button type="button" class="btn-primary" id="load-form-btn">Deschide formularul</button>
-        </div>
-        <iframe id="pd-iframe" data-src="/form.html" title="Formular de programare" style="width:100%;min-height:600px;border:0;display:none;"></iframe>
-        <p style="margin-top:18px;font-size:14px;color:var(--text-sec);">Preferi email? Scrie-ne la <span id="emailLink" style="color:var(--red);cursor:pointer;font-weight:600;"></span></p>
-      </div>
+      <h2>30 de minute cu Alexandru Dan</h2>
+      <p>Spune-mi ce sisteme vrei să conectezi și care e prima întrebare la care ai vrea să răspundă AI. În discuție stabilim ce ar merita testat într-un pilot.</p>
+      <a class="deck-email" href="mailto:alex@tvl.tech">alex@tvl.tech</a>
     </div>
   </div>
 </section>
@@ -745,7 +405,7 @@
       <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-end;">
         <div style="display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end;">
           <a href="https://tvl.tech" target="_blank" rel="noopener">TVL Tech</a>
-          <a href="#challenge">Provocarea</a>
+          <a href="#board">CEO și Consiliu</a>
           <a href="#how">Cum funcționează</a>
           <a href="#reliability">Fiabilitate</a>
           <a href="#contact">Contact</a>
@@ -755,12 +415,12 @@
           <a href="https://www.tvl.tech/terms-and-conditions" target="_blank" rel="noopener">Termeni</a>
           <a href="https://www.tvl.tech/terms-and-conditions#Confidentialitate" target="_blank" rel="noopener">Confidențialitate</a>
         </div>
-        <p>© <span id="year"></span> TVL Tech · Luxemburg · România · Statele Unite · <span id="emailLink2" style="color:#888;cursor:pointer;"></span></p>
+        <p>© <span id="year"></span> TVL Tech · Luxemburg · România · Statele Unite · <a href="mailto:alex@tvl.tech">alex@tvl.tech</a></p>
       </div>
     </div>
   </div>
 </footer>
 
-<script src="../index.js"></script>
+<script src="../index.js?v=connector-20261205"></script>
 </body>
 </html>

@@ -23,14 +23,13 @@ No build tools, bundler, or package manager — open `index.html` in a browser a
 - `index.html` — English page (`lang="en"`), canonical root
 - `ro/index.html` — Romanian page (`lang="ro"`); references assets one level up (`../index.css`, `../index.js`, `../fonts/`, `../images/`)
 - `index.css` — all styles, shared by both pages. It has grown by appended blocks over time (banner comments mark each: "REDESIGN v2/v3", "CONTRAST FIXES", etc.). Later blocks intentionally override earlier ones. `@font-face` rules are inlined at the very top.
-- `index.js` — shared vanilla JS: nav frosts on scroll (`.scrolled`), click-to-load booking form, dynamic year, hamburger menu, FAQ accordion (ARIA), reduced-motion pause of the hero video, decorative-SVG `aria-hidden`, email de-obfuscation (`sales@tvl.tech` into every `[id^="emailLink"]`)
-- `form.html` — isolated page holding the Pipedrive embed; loaded on demand (see Integrations)
+- `index.js` — shared vanilla JS for nav, dynamic year, hamburger menu, and decorative icons.
 
 ## Page structure (both languages, in order)
 
-hero (coral, animated architecture **video** + "In production" pill) → credibility strip → challenge (pain-point cards) → sovereignty (+ standards band) → how it works (Capture/Route/Deliver) → sources→target (flow diagram) → data refinement (Bronze/Silver/Gold medallion) → capabilities (bento grid) → **works-with** (integrations chips) → reliability & scale (22,000 rows/sec, dark band) → AI agents → how we compare (3 cards + comparison table) → track record → **how we deliver** (Scope/Build/Operate) → **engage** (Scoped pilot / Framework contract / Managed service) → FAQ → contact (coral, click-to-load form) → footer.
+Hero → sources → synchronization → TVL Data Chatbot → CEO and Board examples → governance → recovery → rollout → pilot criteria → pricing → TVL Tech → FAQ → contact → footer.
 
-Content derives from the "TVL Data Transfer v6" deck. Notable verified figures: `22,000 rows/second`, `2 to thousands of nodes`. (The Romstal case study was removed on request; the green "In production" pill was kept without the name.)
+Product positioning and content follow the December 2026 TVL Data Connector deck.
 
 ## Design system (coral-forward)
 
@@ -43,7 +42,7 @@ CSS custom properties in `:root` (top of `index.css`, after the `@font-face` blo
 
 ## Integrations
 
-- **Pipedrive booking form** lives in `form.html` and is **click-to-load**: the contact section shows a facade with an "Open the booking form" button; clicking it sets the iframe `src` to `/form.html`, which is where the Pipedrive loader (and its reCAPTCHA payload) finally runs. This keeps ~600 KB of third-party JS off initial load (that is what earns Performance 100). The `data-pd-webforms` hash is currently the **shared TVL Academy form** — swap in a dedicated TVL Data Transfer form when ready.
+- Contact is by email at alex@tvl.tech. There is no embedded booking form.
 - Everything else is **self-hosted** (fonts, images, video, CSS, JS) — no Google Fonts, no Unsplash, no Cloudflare script. Consistent with the sovereignty positioning.
 
 Assets in `images/`: `architecture.mp4` + `architecture.webm` (hero video), `architecture-static.webp`/`.png` (poster + OG image), plus WebP logos. Prefer WebP; keep a PNG only where needed for the OG meta.
