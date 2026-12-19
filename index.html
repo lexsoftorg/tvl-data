@@ -51,7 +51,14 @@
   },
   "@id": "https://data.tvl.tech/#software",
   "url": "https://data.tvl.tech/",
-  "image": "https://data.tvl.tech/images/tvl-data-connector-preview-v2.png"
+  "image": "https://data.tvl.tech/images/tvl-data-connector-preview-v2.png",
+  "featureList": [
+    "Natural language questions across ERP, CRM and documents",
+    "Permission checked answers scoped to each user role",
+    "Source records shown behind every answer",
+    "Access for approved AI assistants through Model Context Protocol (MCP)",
+    "Data masking and minimization before access"
+  ]
 }
   </script>
 
@@ -84,6 +91,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Check the underlying source records and the matching rules."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we ask questions in plain language?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. TVL Data Chatbot answers natural language questions across your connected systems and shows the source records behind each answer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AI assistants can connect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TVL Data Chatbot, or approved assistants such as Claude, ChatGPT, Gemini and Copilot, through the Model Context Protocol."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is access kept within each role?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The connector checks which records each user can access before returning them, so the chatbot only uses data that user is allowed to see."
       }
     }
   ],
@@ -314,6 +345,9 @@
       <details><summary>What is the difference between TVL Data Connector and TVL Data Chatbot?</summary><p>The connector connects the systems and controls access. The chatbot answers questions using the data the user is allowed to see.</p></details>
       <details><summary>Where can we run it?</summary><p>Choose EU cloud regions, your own cloud or on premises. You retain control of the infrastructure and encryption keys.</p></details>
       <details><summary>How do we verify an answer?</summary><p>Check the underlying source records and the matching rules.</p></details>
+      <details><summary>Can we ask questions in plain language?</summary><p>Yes. TVL Data Chatbot answers natural language questions across your connected systems and shows the source records behind each answer.</p></details>
+      <details><summary>Which AI assistants can connect?</summary><p>TVL Data Chatbot, or approved assistants such as Claude, ChatGPT, Gemini and Copilot, through the Model Context Protocol.</p></details>
+      <details><summary>How is access kept within each role?</summary><p>The connector checks which records each user can access before returning them, so the chatbot only uses data that user is allowed to see.</p></details>
     </div></div></section>
 
 <section class="cta-section" id="contact">
