@@ -51,7 +51,14 @@
   },
   "@id": "https://data.tvl.tech/#software",
   "url": "https://data.tvl.tech/ro/",
-  "image": "https://data.tvl.tech/images/tvl-data-connector-preview-v2.png"
+  "image": "https://data.tvl.tech/images/tvl-data-connector-preview-v2.png",
+  "featureList": [
+    "Întrebări în limbaj natural din ERP, CRM și documente",
+    "Răspunsuri verificate pe permisiuni, în limitele fiecărui rol",
+    "Înregistrările sursă afișate în spatele fiecărui răspuns",
+    "Acces pentru asistenți AI aprobați prin Model Context Protocol (MCP)",
+    "Mascarea și minimizarea datelor înainte de acces"
+  ]
 }
   </script>
 
@@ -84,6 +91,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Verificăm înregistrările sursă și regulile de asociere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Putem pune întrebări în limbaj natural?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. TVL Data Chatbot răspunde la întrebări în limbaj natural din sistemele conectate și arată înregistrările sursă din spatele fiecărui răspuns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ce asistenți AI se pot conecta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TVL Data Chatbot, sau asistenți aprobați precum Claude, ChatGPT, Gemini și Copilot, prin Model Context Protocol."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cum rămâne accesul în limitele fiecărui rol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conectorul verifică ce înregistrări poate accesa fiecare utilizator înainte de a le returna, așa că chatbotul folosește doar datele pe care acel utilizator are dreptul să le vadă."
       }
     }
   ],
@@ -314,6 +345,9 @@
       <details><summary>Care este diferența dintre TVL Data Connector și TVL Data Chatbot?</summary><p>Conectorul leagă sistemele și controlează accesul. Chatbotul răspunde folosind datele pe care utilizatorul are dreptul să le vadă.</p></details>
       <details><summary>Unde putem rula soluția?</summary><p>Alegi o regiune cloud din UE, cloudul propriu sau infrastructura locală. Controlezi infrastructura și păstrezi cheile de criptare.</p></details>
       <details><summary>Cum verificăm un răspuns?</summary><p>Verificăm înregistrările sursă și regulile de asociere.</p></details>
+      <details><summary>Putem pune întrebări în limbaj natural?</summary><p>Da. TVL Data Chatbot răspunde la întrebări în limbaj natural din sistemele conectate și arată înregistrările sursă din spatele fiecărui răspuns.</p></details>
+      <details><summary>Ce asistenți AI se pot conecta?</summary><p>TVL Data Chatbot, sau asistenți aprobați precum Claude, ChatGPT, Gemini și Copilot, prin Model Context Protocol.</p></details>
+      <details><summary>Cum rămâne accesul în limitele fiecărui rol?</summary><p>Conectorul verifică ce înregistrări poate accesa fiecare utilizator înainte de a le returna, așa că chatbotul folosește doar datele pe care acel utilizator are dreptul să le vadă.</p></details>
     </div></div></section>
 
 <section class="cta-section" id="contact">
